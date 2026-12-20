@@ -1,0 +1,21 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "6294a8b9-705b-4def-b323-ea72d1d73958")
+	(paper "A3")
+	(title_block
+		(title "Control y proteccion Barco RC")
+		(rev "A")
+		(company "Proyecto Barco-RC")
+		(comment 1 "Revision A - bateria 2S GEA332S30X6GT")
+		(comment 2 "Propulsion fuera de PCB; solo control, BEC y sensado")
+	)
+	(lib_symbols)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
