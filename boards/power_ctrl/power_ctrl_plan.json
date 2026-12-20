@@ -1,0 +1,116 @@
+{
+  "paper": "A3",
+  "title": "Barco RC - distribucion, medida y failsafe",
+  "rev": "A",
+  "date": "2026-12-20",
+  "company": "Proyecto personal",
+  "comments": ["Bateria 2S; motor fuera de la PCB", "RX y logica independientes del BEC de servo"],
+  "blocks": [
+    {
+      "title": "Entrada 2S protegida (solo logica)", "color": "orange",
+      "parts": [
+        {"ref":"J1","lib":"Connector_Generic:Conn_01x02","value":"VBAT_2S_SENSE","at":[-30,0],"fp":"Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical","mpn":"B2B-XH-A","text":"above"},
+        {"ref":"F1","lib":"Device:Polyfuse","value":"100mA 60V","at":[-18,0],"rot":90,"fp":"Fuse:Fuse_1206_3216Metric","mpn":"0ZCJ0010FF2E","text":"above"},
+        {"ref":"D1","lib":"Device:D_Schottky","value":"SS14","at":[-6,0],"fp":"Diode_SMD:D_SMA","mpn":"SS14","text":"above"},
+        {"ref":"D2","lib":"Device:D_TVS","value":"SMAJ12A","at":[8,2],"rot":90,"fp":"Diode_SMD:D_SMA","mpn":"SMAJ12A","text":"right"},
+        {"ref":"C1","lib":"Device:C_Small","value":"10uF 16V","at":[18,2],"fp":"Capacitor_SMD:C_1206_3216Metric","mpn":"GRM31CR61C106KA88L","text":"right"},
+        {"ref":"C2","lib":"Device:C_Small","value":"100nF 50V","at":[30,2],"fp":"Capacitor_SMD:C_0603_1608Metric","mpn":"CC0603KRX7R9BB104","text":"right"}
+      ],
+      "wires": [],
+      "power": [{"pin":"J1.2","net":"GND"},{"pin":"D2.1","net":"GND"},{"pin":"C1.2","net":"GND"},{"pin":"C2.2","net":"GND"}],
+      "labels": [{"pin":"J1.1","net":"VBAT_RAW"},{"pin":"F1.1","net":"VBAT_RAW"},{"pin":"F1.2","net":"VBAT_FUSED"},{"pin":"D1.2","net":"VBAT_FUSED"},{"pin":"D1.1","net":"VIN_PROT"},{"pin":"D2.2","net":"VIN_PROT"},{"pin":"C1.1","net":"VIN_PROT"},{"pin":"C2.1","net":"VIN_PROT"}],
+      "flags": []
+    },
+    {
+      "title": "Reguladores independientes", "color": "red",
+      "parts": [
+        {"ref":"U1","lib":"Regulator_Linear:MCP1703Ax-330xxTT","value":"MCP1703AT-3302E/CB","at":[0,-10],"fp":"Package_TO_SOT_SMD:SOT-23","mpn":"MCP1703AT-3302E/CB","text":"above"},
+        {"ref":"C3","lib":"Device:C_Small","value":"1uF 16V","at":[-14,-4],"fp":"Capacitor_SMD:C_0603_1608Metric","mpn":"GRM188R61C105KA93D","text":"left"},
+        {"ref":"C4","lib":"Device:C_Small","value":"1uF 10V","at":[14,-4],"fp":"Capacitor_SMD:C_0603_1608Metric","mpn":"GRM188R61A105KA61D","text":"right"},
+        {"ref":"U3","lib":"Regulator_Linear:MCP1703Ax-500xxTT","value":"MCP1703AT-5002E/CB","at":[0,12],"fp":"Package_TO_SOT_SMD:SOT-23","mpn":"MCP1703AT-5002E/CB","text":"below"},
+        {"ref":"C9","lib":"Device:C_Small","value":"1uF 16V","at":[-14,18],"fp":"Capacitor_SMD:C_0603_1608Metric","mpn":"GRM188R61C105KA93D","text":"left"},
+        {"ref":"C10","lib":"Device:C_Small","value":"1uF 10V","at":[14,18],"fp":"Capacitor_SMD:C_0603_1608Metric","mpn":"GRM188R61A105KA61D","text":"right"},
+        {"ref":"J8","lib":"Connector_Generic:Conn_01x02","value":"RX_POWER_5V","at":[28,12],"rot":180,"fp":"Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical","mpn":"B2B-XH-A","text":"right"}
+      ],
+      "wires": [],
+      "power": [{"pin":"U1.1","net":"GND"},{"pin":"U1.2","net":"+3V3"},{"pin":"C3.2","net":"GND"},{"pin":"C4.1","net":"+3V3"},{"pin":"C4.2","net":"GND"},{"pin":"U3.1","net":"GND"},{"pin":"U3.2","net":"+5V_RX"},{"pin":"C9.2","net":"GND"},{"pin":"C10.1","net":"+5V_RX"},{"pin":"C10.2","net":"GND"},{"pin":"J8.1","net":"+5V_RX"},{"pin":"J8.2","net":"GND"}],
+      "labels": [{"pin":"U1.3","net":"VIN_PROT"},{"pin":"C3.1","net":"VIN_PROT"},{"pin":"U3.3","net":"VIN_PROT"},{"pin":"C9.1","net":"VIN_PROT"}],
+      "flags": []
+    },
+    {
+      "title": "Entradas receptor (solo senal y masa)", "color": "purple",
+      "parts": [
+        {"ref":"J2","lib":"Connector_Generic:Conn_01x02","value":"RX_THROTTLE_SIG","at":[-34,-16],"rot":180,"fp":"Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical","mpn":"M20-9990246","text":"left"},
+        {"ref":"J3","lib":"Connector_Generic:Conn_01x02","value":"RX_ARM_SIG","at":[-34,0],"rot":180,"fp":"Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical","mpn":"M20-9990246","text":"left"},
+        {"ref":"J4","lib":"Connector_Generic:Conn_01x02","value":"RX_STEER_SIG","at":[-34,16],"rot":180,"fp":"Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical","mpn":"M20-9990246","text":"left"},
+        {"ref":"Q2","lib":"Transistor_FET:2N7002","value":"2N7002","at":[-8,-16],"fp":"Package_TO_SOT_SMD:SOT-23","mpn":"2N7002","text":"above"},
+        {"ref":"Q3","lib":"Transistor_FET:2N7002","value":"2N7002","at":[-8,0],"fp":"Package_TO_SOT_SMD:SOT-23","mpn":"2N7002","text":"above"},
+        {"ref":"Q4","lib":"Transistor_FET:2N7002","value":"2N7002","at":[-8,16],"fp":"Package_TO_SOT_SMD:SOT-23","mpn":"2N7002","text":"above"},
+        {"ref":"R1","lib":"Device:R_Small","value":"10k","at":[10,-16],"fp":"Resistor_SMD:R_0603_1608Metric","mpn":"RC0603FR-0710KL","text":"right"},
+        {"ref":"R2","lib":"Device:R_Small","value":"10k","at":[10,0],"fp":"Resistor_SMD:R_0603_1608Metric","mpn":"RC0603FR-0710KL","text":"right"},
+        {"ref":"R3","lib":"Device:R_Small","value":"10k","at":[10,16],"fp":"Resistor_SMD:R_0603_1608Metric","mpn":"RC0603FR-0710KL","text":"right"}
+      ],
+      "wires": [],
+      "power": [{"pin":"J2.1","net":"GND"},{"pin":"J3.1","net":"GND"},{"pin":"J4.1","net":"GND"},{"pin":"Q2.2","net":"GND"},{"pin":"Q3.2","net":"GND"},{"pin":"Q4.2","net":"GND"},{"pin":"R1.1","net":"+3V3"},{"pin":"R2.1","net":"+3V3"},{"pin":"R3.1","net":"+3V3"}],
+      "labels": [{"pin":"J2.2","net":"THR_RAW"},{"pin":"Q2.1","net":"THR_RAW"},{"pin":"Q2.3","net":"THR_L"},{"pin":"R1.2","net":"THR_L"},{"pin":"J3.2","net":"ARM_RAW"},{"pin":"Q3.1","net":"ARM_RAW"},{"pin":"Q3.3","net":"ARM_L"},{"pin":"R2.2","net":"ARM_L"},{"pin":"J4.2","net":"STEER_RAW"},{"pin":"Q4.1","net":"STEER_RAW"},{"pin":"Q4.3","net":"STEER_L"},{"pin":"R3.2","net":"STEER_L"}],
+      "flags": []
+    },
+    {
+      "title": "Microcontrolador de seguridad", "color": "blue",
+      "parts": [
+        {"ref":"U2","lib":"MCU_Microchip_ATtiny:ATtiny1604-SS","value":"ATTINY1604-SSN","at":[0,0],"fp":"Package_SO:SOIC-14_3.9x8.7mm_P1.27mm","mpn":"ATTINY1604-SSN","text":"above"},
+        {"ref":"C5","lib":"Device:C_Small","value":"100nF","at":[-18,-12],"fp":"Capacitor_SMD:C_0603_1608Metric","mpn":"CC0603KRX7R9BB104","text":"left"},
+        {"ref":"C6","lib":"Device:C_Small","value":"1uF","at":[-18,0],"fp":"Capacitor_SMD:C_0603_1608Metric","mpn":"GRM188R61A105KA61D","text":"left"},
+        {"ref":"R6","lib":"Device:R_Small","value":"1k","at":[22,-2],"rot":90,"fp":"Resistor_SMD:R_0603_1608Metric","mpn":"RC0603FR-071KL","text":"above"},
+        {"ref":"D3","lib":"Device:LED_Small","value":"GREEN","at":[34,-2],"rot":180,"fp":"LED_SMD:LED_0603_1608Metric","mpn":"LTST-C190KGKT","text":"above"},
+        {"ref":"J7","lib":"Connector_Generic:Conn_01x03","value":"UPDI","at":[30,12],"rot":180,"fp":"Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical","mpn":"M20-9990346","text":"right"}
+      ],
+      "wires": [],
+      "power": [{"pin":"U2.1","net":"+3V3"},{"pin":"U2.14","net":"GND"},{"pin":"C5.1","net":"+3V3"},{"pin":"C5.2","net":"GND"},{"pin":"C6.1","net":"+3V3"},{"pin":"C6.2","net":"GND"},{"pin":"D3.1","net":"GND"},{"pin":"J7.1","net":"+3V3"},{"pin":"J7.2","net":"GND"}],
+      "labels": [{"pin":"U2.9","net":"THR_L"},{"pin":"U2.8","net":"ARM_L"},{"pin":"U2.7","net":"STEER_L"},{"pin":"U2.6","net":"VBAT_SENSE"},{"pin":"U2.10","net":"UPDI"},{"pin":"J7.3","net":"UPDI"},{"pin":"U2.11","net":"ESC_GATE"},{"pin":"U2.12","net":"STATUS_LED"},{"pin":"R6.1","net":"STATUS_LED"},{"pin":"R6.2","net":"LED_A"},{"pin":"D3.2","net":"LED_A"}],
+      "nc": ["U2.13","U2.2","U2.3","U2.4","U2.5"],
+      "flags": []
+    },
+    {
+      "title": "Medida de bateria", "color": "yellow",
+      "parts": [
+        {"ref":"R8","lib":"Device:R_Small","value":"100k 1%","at":[0,-8],"fp":"Resistor_SMD:R_0603_1608Metric","mpn":"RC0603FR-07100KL","text":"right"},
+        {"ref":"R9","lib":"Device:R_Small","value":"47k 1%","at":[0,4],"fp":"Resistor_SMD:R_0603_1608Metric","mpn":"RC0603FR-0747KL","text":"right"},
+        {"ref":"C8","lib":"Device:C_Small","value":"10nF","at":[16,4],"fp":"Capacitor_SMD:C_0603_1608Metric","mpn":"CC0603KRX7R9BB103","text":"right"}
+      ],
+      "wires": [],
+      "power": [{"pin":"R9.2","net":"GND"},{"pin":"C8.2","net":"GND"}],
+      "labels": [{"pin":"R8.1","net":"VIN_PROT"},{"pin":"R8.2","net":"VBAT_SENSE"},{"pin":"R9.1","net":"VBAT_SENSE"},{"pin":"C8.1","net":"VBAT_SENSE"}],
+      "flags": []
+    },
+    {
+      "title": "BEC de ESC, servo y salida ESC", "color": "green",
+      "parts": [
+        {"ref":"J6","lib":"Connector_Generic:Conn_01x03","value":"ESC_BEC_PWM","at":[-30,-8],"rot":180,"fp":"Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical","mpn":"M20-9990346","text":"left"},
+        {"ref":"F2","lib":"Device:Polyfuse","value":"2A hold","at":[-12,-8],"rot":90,"fp":"Fuse:Fuse_1812_4532Metric","mpn":"MF-MSMF200/16X-2","text":"above"},
+        {"ref":"C7","lib":"Device:C_Small","value":"47uF 10V","at":[2,-4],"fp":"Capacitor_SMD:C_1210_3225Metric","mpn":"GRM32ER61A476KE20L","text":"right"},
+        {"ref":"Q1","lib":"Transistor_FET:2N7002","value":"2N7002","at":[-8,10],"fp":"Package_TO_SOT_SMD:SOT-23","mpn":"2N7002","text":"above"},
+        {"ref":"R4","lib":"Device:R_Small","value":"10k","at":[8,10],"fp":"Resistor_SMD:R_0603_1608Metric","mpn":"RC0603FR-0710KL","text":"right"},
+        {"ref":"R5","lib":"Device:R_Small","value":"100R","at":[22,14],"rot":90,"fp":"Resistor_SMD:R_0603_1608Metric","mpn":"RC0603FR-07100RL","text":"above"},
+        {"ref":"J5","lib":"Connector_Generic:Conn_01x03","value":"SERVO_RUDDER","at":[36,12],"rot":180,"fp":"Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical","mpn":"M20-9990346","text":"right"}
+      ],
+      "wires": [],
+      "power": [{"pin":"J6.1","net":"GND"},{"pin":"C7.2","net":"GND"},{"pin":"Q1.2","net":"GND"},{"pin":"R4.1","net":"+3V3"},{"pin":"J5.1","net":"GND"},{"pin":"J5.2","net":"BEC6V"}],
+      "labels": [{"pin":"J6.2","net":"BEC_RAW"},{"pin":"F2.1","net":"BEC_RAW"},{"pin":"F2.2","net":"BEC6V"},{"pin":"C7.1","net":"BEC6V"},{"pin":"J6.3","net":"ESC_SIG"},{"pin":"Q1.3","net":"ESC_SIG"},{"pin":"R4.2","net":"ESC_SIG"},{"pin":"Q1.1","net":"ESC_GATE"},{"pin":"R5.1","net":"STEER_RAW"},{"pin":"R5.2","net":"SERVO_SIG"},{"pin":"J5.3","net":"SERVO_SIG"}],
+      "flags": []
+    }
+  ],
+  "netclasses": [
+    {"name":"BEC/Servo","color":"green","nets":["BEC6V","BEC_RAW"]},
+    {"name":"Logic power","color":"red","nets":["+3V3","+5V_RX","VIN_PROT"]},
+    {"name":"RC PWM","color":"purple","nets":["THR_*","ARM_*","STEER_*","ESC_*"]}
+  ],
+  "notes": [
+    "1. J1 solo sensa y alimenta logica; el lazo bateria-ESC-motor es externo.",
+    "2. El receptor se alimenta por J8; J2-J4 llevan solo senal y masa.",
+    "3. U3 evita que un servo atascado cause brownout del receptor.",
+    "4. Q2-Q4 y Q1 invierten PWM; firmware y prueba sin helice deben verificar polaridad.",
+    "5. F2 protege solo BEC-servo; fusible principal externo de 15 A junto a bateria.",
+    "6. No paralelizar salidas BEC ni reinsertar conductores rojos en J2-J4."
+  ]
+}
