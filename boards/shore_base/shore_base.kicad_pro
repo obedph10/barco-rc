@@ -629,7 +629,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.15,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -638,9 +638,9 @@
         "microvia_drill": 0.1,
         "name": "Default",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": -1,
+        "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.25,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
@@ -661,25 +661,39 @@
         "tuning_profile": ""
       },
       {
+        "clearance": 0.2,
         "name": "Power 3V3",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgb(192, 57, 43)",
-        "tuning_profile": ""
+        "track_width": 0.65,
+        "tuning_profile": "",
+        "via_diameter": 0.65,
+        "via_drill": 0.3
       },
       {
+        "clearance": 0.2,
         "name": "Power 5V",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgb(211, 84, 0)",
-        "tuning_profile": ""
+        "track_width": 0.7,
+        "tuning_profile": "",
+        "via_diameter": 0.7,
+        "via_drill": 0.35
       },
       {
+        "clearance": 0.15,
+        "diff_pair_gap": 0.18,
+        "diff_pair_width": 0.25,
         "name": "USB Data",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgb(108, 52, 131)",
-        "tuning_profile": ""
+        "track_width": 0.25,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
       }
     ],
     "meta": {
@@ -692,19 +706,7 @@
     "netclass_patterns": [
       {
         "netclass": "Power 5V",
-        "pattern": "+5V"
-      },
-      {
-        "netclass": "Power 5V",
         "pattern": "*VBUS_RAW"
-      },
-      {
-        "netclass": "Power 5V",
-        "pattern": "VBUS_HOST"
-      },
-      {
-        "netclass": "Power 3V3",
-        "pattern": "+3V3"
       },
       {
         "netclass": "USB Data",
@@ -729,6 +731,42 @@
       {
         "netclass": "Debug",
         "pattern": "*ESP_*"
+      },
+      {
+        "netclass": "Power 5V",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "Power 5V",
+        "pattern": "/VBUS_RAW"
+      },
+      {
+        "netclass": "Power 5V",
+        "pattern": "VBUS_RAW"
+      },
+      {
+        "netclass": "Power 5V",
+        "pattern": "VBUS_HOST"
+      },
+      {
+        "netclass": "Power 3V3",
+        "pattern": "+3V3"
+      },
+      {
+        "netclass": "USB Data",
+        "pattern": "/USB_D*"
+      },
+      {
+        "netclass": "USB Data",
+        "pattern": "/USB_MCU_D*"
+      },
+      {
+        "netclass": "USB Data",
+        "pattern": "USB_D*"
+      },
+      {
+        "netclass": "USB Data",
+        "pattern": "USB_MCU_D*"
       }
     ]
   },
