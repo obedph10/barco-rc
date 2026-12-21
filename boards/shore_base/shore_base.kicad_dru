@@ -26,7 +26,7 @@
 )
 
 (rule "fab: silkscreen text line"
-	(condition "A.Layer == 'F.SilkS' || A.Layer == 'B.SilkS'")
+	(condition "A.Type == 'Text' && (A.Layer == 'F.SilkS' || A.Layer == 'B.SilkS')")
 	(constraint line_width (min 0.15mm))
 )
 
