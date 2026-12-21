@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "shore_base_local")(type "KiCad")(uri "${KIPRJMOD}/shore_base_local.pretty")(options "")(descr "Project-local datasheet-matched footprints for shore_base"))
+)
