@@ -98,3 +98,33 @@
 4. **[RECOMENDADO] `C4`, `C9` (`EEE-FK1A471P`):** Cambiar símbolo esquemático de `Device:C_Small` a `Device:C_Polarized_Small` (manteniendo Pad 1 = `+`, Pad 2 = `-`).
 5. **[RECOMENDADO] `U2` (`ESP32-S3-WROOM-1-N8`):** Aumentar los 12 taladros térmicos de pad 41 de `0.20 mm` a `0.30 mm` (con pad `0.60 mm`) para cumplir la regla estándar sin sobrecosto del fabricante en 2 capas.
 6. **[RECOMENDADO] `J2`, `J3`, `J4` (`PZ254V-11-xxP`):** Aumentar el taladro PTH de `1.00 mm` a `1.05–1.10 mm` (pad `1.75–1.80 mm`) para garantizar holgura cómoda con pines cuadrados de `0.64 mm` (diagonal `0.905 mm`).
+
+---
+
+## Verificación Post-Corrección (2026-12-20)
+
+Se aplicaron las correcciones críticas (`FAIL`) y recomendadas (`WARN`) de huellas, polaridad/símbolos y modelos 3D directamente sobre `boards/power_ctrl/power_ctrl.kicad_sch` y `boards/power_ctrl/power_ctrl.kicad_pcb` mediante `kicad_edit`, creando la biblioteca local del proyecto `boards/power_ctrl/power_ctrl_local.pretty` (registrada en `boards/power_ctrl/fp-lib-table`) y el modelo 3D `boards/power_ctrl/3dmodels/Fuse_1812_BSMD1812-200-30V.step`.
+
+### Correcciones Aplicadas
+
+| Ref(s) | Cambio aplicado (Esquemático + PCB) | Estado post-fix |
+| :--- | :--- | :---: |
+| **`D2`** (`SMAJ12A`, `C19077531`) | Símbolo reemplazado de `Device:D_TVS` a `Device:D_Zener` (`rot=270°`) con **Pin 1 (`K`) → `VIN_PROT`** y **Pin 2 (`A`) → `GND`**. En PCB rotado a `rot=180°`: Pad 1 (`K`, banda plateada) en `VIN_PROT` y Pad 2 (`A`) en `GND` sin cruce de pistas. | **PASS** |
+| **`D3`, `D4`** (`PESD5V0S1UL,315`, `C85402`) | Símbolo reemplazado de `Device:D_TVS` a `Device:D_Zener` (`rot=270°`) con **Pin 1 (`K`) → `/ESC_SIG` (`D3`) y `/SERVO_SIG` (`D4`)**, **Pin 2 (`A`) → `GND`**. En PCB rotados a `rot=180°` manteniendo la vía de `GND` pegada al Pad 2 (`A`). | **PASS** |
+| **`F2`** (`BSMD1812-200-30V`, `C960026`) | Creada huella local `power_ctrl_local:Fuse_1812_BSMD1812-200-30V` según datasheet (pads `1.50 × 3.45 mm`, gap interno `2.30 mm`, span centro-a-centro `3.80 mm`) y modelo 3D STEP `boards/power_ctrl/3dmodels/Fuse_1812_BSMD1812-200-30V.step` (`4.55 × 3.24 × 1.10 mm`). Asignada en esquemático/PCB y re-enrutadas `/BEC_RAW` y `BEC6V` (`1.5 mm` en `F.Cu`). | **PASS** |
+| **`C4`, `C9`** (`EEE-FK1A471P`, `C178530`) | Símbolo esquemático actualizado de `Device:C_Small` a `Device:C_Polarized_Small`, confirmando **Pin 1 (`+`) → `+3V3` / `BEC6V`** y **Pin 2 (`-`) → `GND`**. | **PASS** |
+| **`J2`, `J3`, `J4`** (`PZ254V-11-06P` / `PZ254V-11-03P`) | Creadas huellas locales `power_ctrl_local:PinHeader_1x06_P2.54mm_D1.08mm` y `power_ctrl_local:PinHeader_1x03_P2.54mm_D1.08mm` (taladro PTH `1.08 mm`, pad `1.75 mm`, modelos 3D estándar KiCad `PinHeader_1x06/1x03_P2.54mm_Vertical.step`) y re-enrutadas pistas desplazadas (`/UART_TX`, `/ESP_EN`). | **PASS** |
+
+*(Nota DFM: `U2` mantiene la huella estándar `RF_Module:ESP32-S3-WROOM-1` con sus 12 vías térmicas de `0.20 mm` en pad 41; verificar tolerancia/tarifa con el fabricante si se fabrica en 2 capas estándar).*
+
+### Resultados de Verificación Automática y Visual
+
+1. **ERC + Auditoría de esquemático (`kicad_edit {audit: {erc: true}}`):** **AUDIT CLEAN** — `0` errores ERC, `0` advertencias ERC, `0` solapamientos de texto/símbolos.
+2. **DRC + Paridad esquemática (`kicad-cli pcb drc --severity-all --schematic-parity`):** **`0` errores**, **`0` ítems sin conectar**, **`0` discrepancias de paridad esquemática** (solo 105 advertencias preexistentes de `line_width` en serigrafía).
+3. **Exportación STEP (`kicad-cli pcb export step --subst-models`):** **`0` modelos 3D faltantes** (`27/27` componentes exportados, `2.95 MB`).
+4. **Inspección visual 3D (`top`, `bottom`, `iso`):**
+   - `D2`: banda plateada de cátodo alineada al Pad 1 (`VIN_PROT`, lado derecho).
+   - `D3` y `D4`: barra de cátodo en serigrafía alineada al lado de señal (`/ESC_SIG`, `/SERVO_SIG`) y Pad 2 (`A`) junto a la vía `GND`.
+   - `F2`: cuerpo 3D 1812 presente y centrado sobre los pads de `1.50 × 3.45 mm` con pistas `BEC` de `1.5 mm` limpias.
+   - `C4` y `C9`: polaridad (`+` / base biselada en `+3V3` y `BEC6V`, franja negra en `GND`) verificada.
+   - `J2`, `J3`, `J4`: pines cuadrados holgados dentro de los taladros PTH de `1.08 mm`, sin colisiones ni voladizos.
