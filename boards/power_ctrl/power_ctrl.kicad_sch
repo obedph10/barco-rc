@@ -4419,6 +4419,7 @@
 	(global_label "VIN_PROT"
 		(shape passive)
 		(at 154.94 40.64 90)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4427,19 +4428,22 @@
 		)
 		(uuid "08cd2f41-503a-4cd1-90ad-400c497c1c68")
 		(property "Intersheetrefs" ""
-			(at 0 0 0)
+			(at 154.94 29.9365 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 	)
 	(global_label "VIN_PROT"
 		(shape passive)
 		(at 111.76 35.56 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4448,19 +4452,22 @@
 		)
 		(uuid "1665f7b8-03c7-48ed-a680-fbad1c912bd8")
 		(property "Intersheetrefs" ""
-			(at 0 0 0)
+			(at 122.4635 35.56 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 	)
 	(global_label "PWM_ESC"
 		(shape passive)
 		(at 289.56 152.4 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4469,19 +4476,22 @@
 		)
 		(uuid "170ac6aa-f1f9-42fe-a043-20ea153d4d88")
 		(property "Intersheetrefs" ""
-			(at 0 0 0)
+			(at 278.9172 152.4 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 	)
 	(global_label "BEC6V"
 		(shape passive)
 		(at 269.24 160.02 90)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4490,19 +4500,22 @@
 		)
 		(uuid "1ce6a197-2527-4aec-b3da-4917b70c9ae2")
 		(property "Intersheetrefs" ""
-			(at 0 0 0)
+			(at 269.24 152.159 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 	)
 	(global_label "VIN_PROT"
 		(shape passive)
 		(at 68.58 167.64 90)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4511,19 +4524,22 @@
 		)
 		(uuid "431e197c-0b6c-4cc1-ab53-1259a1bf13e1")
 		(property "Intersheetrefs" ""
-			(at 0 0 0)
+			(at 68.58 156.9365 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 	)
 	(global_label "VIN_PROT"
 		(shape passive)
 		(at 48.26 104.14 90)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4532,19 +4548,22 @@
 		)
 		(uuid "626b1d43-b14c-46ee-992f-96ef5582bcb6")
 		(property "Intersheetrefs" ""
-			(at 0 0 0)
+			(at 48.26 93.4365 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 	)
 	(global_label "VIN_PROT"
 		(shape passive)
 		(at 127 39.37 90)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4553,19 +4572,22 @@
 		)
 		(uuid "6cbdc938-9d0c-41bd-85ef-277f46b27822")
 		(property "Intersheetrefs" ""
-			(at 0 0 0)
+			(at 127 28.6665 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 	)
 	(global_label "VIN_PROT"
 		(shape passive)
 		(at 180.34 40.64 90)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4574,19 +4596,22 @@
 		)
 		(uuid "7196e663-6925-4465-b7e2-7b53a3fb72f4")
 		(property "Intersheetrefs" ""
-			(at 0 0 0)
+			(at 180.34 29.9365 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 	)
 	(global_label "VIN_PROT"
 		(shape passive)
 		(at 71.12 99.06 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4595,19 +4620,22 @@
 		)
 		(uuid "75426b62-3c08-4c61-afec-ac081dd8bdb5")
 		(property "Intersheetrefs" ""
-			(at 0 0 0)
+			(at 60.4165 99.06 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 	)
 	(global_label "PWM_ESC"
 		(shape passive)
 		(at 261.62 73.66 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4616,19 +4644,22 @@
 		)
 		(uuid "8b219b9f-2c79-497d-a181-c2361972ca35")
 		(property "Intersheetrefs" ""
-			(at 0 0 0)
+			(at 250.9772 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 	)
 	(global_label "VBAT_SENSE"
 		(shape passive)
 		(at 261.62 71.12 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4637,19 +4668,22 @@
 		)
 		(uuid "8f6166cc-70d2-4fa1-9778-f64802f96963")
 		(property "Intersheetrefs" ""
-			(at 0 0 0)
+			(at 248.3162 71.12 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 	)
 	(global_label "PWM_SERVO"
 		(shape passive)
 		(at 261.62 83.82 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4658,19 +4692,22 @@
 		)
 		(uuid "9f40be60-2abf-41c6-b77a-c92fffff44b2")
 		(property "Intersheetrefs" ""
-			(at 0 0 0)
+			(at 248.5581 83.82 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 	)
 	(global_label "PWM_SERVO"
 		(shape passive)
 		(at 289.56 195.58 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4679,19 +4716,22 @@
 		)
 		(uuid "a263f16f-ef83-42ab-b6e0-940ed27a1a19")
 		(property "Intersheetrefs" ""
-			(at 0 0 0)
+			(at 276.4981 195.58 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 	)
 	(global_label "BEC6V"
 		(shape passive)
 		(at 254 157.48 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4700,19 +4740,22 @@
 		)
 		(uuid "a524b6cc-a39e-40c9-a096-fed66be5b0ba")
 		(property "Intersheetrefs" ""
-			(at 0 0 0)
+			(at 261.861 157.48 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 	)
 	(global_label "VBAT_SENSE"
 		(shape passive)
 		(at 86.36 187.96 90)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4721,18 +4764,19 @@
 		)
 		(uuid "b3a6674f-907e-45a9-80f3-8abd40880bd6")
 		(property "Intersheetrefs" ""
-			(at 0 0 0)
+			(at 86.36 174.6562 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small")
 		(lib_id "Device:R_Small")
 		(at 68.58 172.72 0)
 		(unit 1)
@@ -4770,6 +4814,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 68.58 172.72 0)
@@ -4793,11 +4842,16 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "0603WAF1003T5E"
 			(at 68.58 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "b7bb242b-a347-4554-b0eb-bc98396d02dd")
@@ -4815,7 +4869,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 228.6 160.02 0)
 		(unit 1)
@@ -4893,7 +4946,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:+3V3")
 		(lib_id "power:+3V3")
 		(at 226.06 38.1 0)
 		(unit 1)
@@ -4971,7 +5023,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small")
 		(lib_id "Device:R_Small")
 		(at 226.06 66.04 0)
 		(unit 1)
@@ -5009,6 +5060,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 226.06 66.04 0)
@@ -5032,11 +5088,16 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
 			(at 226.06 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "af9a594e-5d46-4f2d-89a0-8c85d1a40fd3")
@@ -5054,7 +5115,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 180.34 50.8 0)
 		(unit 1)
@@ -5132,7 +5192,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:+3V3")
 		(lib_id "power:+3V3")
 		(at 165.1 104.14 0)
 		(unit 1)
@@ -5210,7 +5269,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 48.26 114.3 0)
 		(unit 1)
@@ -5288,7 +5346,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 83.82 116.84 0)
 		(unit 1)
@@ -5366,7 +5423,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 248.92 43.18 0)
 		(unit 1)
@@ -5388,7 +5444,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1uF 10V"
+		(property "Value" "1uF 50V"
 			(at 251.144 44.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5404,6 +5460,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 248.92 43.18 0)
@@ -5427,11 +5488,16 @@
 				)
 			)
 		)
-		(property "MPN" "GRM188R61A105KA61D"
+		(property "MPN" "CL10A105KB8NNNC"
 			(at 248.92 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "65b52e9e-dd4d-49a3-b002-f895b6b1b9a0")
@@ -5449,7 +5515,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector_Generic:Conn_01x02")
 		(lib_id "Connector_Generic:Conn_01x02")
 		(at 40.64 40.64 180)
 		(unit 1)
@@ -5487,6 +5552,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 40.64 40.64 0)
@@ -5510,11 +5580,16 @@
 				)
 			)
 		)
-		(property "MPN" "B2B-XH-A"
+		(property "MPN" "B2B-XH-A(LF)(SN)"
 			(at 40.64 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "648e74ae-1032-4725-879f-1051709b82bc")
@@ -5532,7 +5607,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 68.58 218.44 0)
 		(unit 1)
@@ -5610,7 +5684,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 269.24 165.1 0)
 		(unit 1)
@@ -5648,6 +5721,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 269.24 165.1 0)
@@ -5676,6 +5754,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "8f8026a5-d551-4ded-abb5-74ba608cbcec")
@@ -5693,7 +5776,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 269.24 170.18 0)
 		(unit 1)
@@ -5771,7 +5853,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:+3V3")
 		(lib_id "power:+3V3")
 		(at 139.7 104.14 0)
 		(unit 1)
@@ -5849,7 +5930,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 325.12 214.63 0)
 		(unit 1)
@@ -5927,7 +6007,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:PWR_FLAG")
 		(lib_id "power:PWR_FLAG")
 		(at 109.22 35.56 0)
 		(unit 1)
@@ -6005,7 +6084,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:+3V3")
 		(lib_id "power:+3V3")
 		(at 96.52 96.52 0)
 		(unit 1)
@@ -6083,7 +6161,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 365.76 193.04 0)
 		(unit 1)
@@ -6161,7 +6238,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 279.4 111.76 0)
 		(unit 1)
@@ -6239,7 +6315,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:Polyfuse")
 		(lib_id "Device:Polyfuse")
 		(at 238.76 157.48 90)
 		(unit 1)
@@ -6260,7 +6335,7 @@
 				)
 			)
 		)
-		(property "Value" "2A hold"
+		(property "Value" "2A hold 30V"
 			(at 238.76 154.856 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6275,6 +6350,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 238.76 157.48 0)
@@ -6298,11 +6378,16 @@
 				)
 			)
 		)
-		(property "MPN" "MF-MSMF200/16X-2"
+		(property "MPN" "BSMD1812-200-30V"
 			(at 238.76 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "360e45fc-68ef-471b-a58d-6ebe42bb9044")
@@ -6320,7 +6405,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector_Generic:Conn_01x03")
 		(lib_id "Connector_Generic:Conn_01x03")
 		(at 208.28 154.94 180)
 		(unit 1)
@@ -6358,6 +6442,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 208.28 154.94 0)
@@ -6381,11 +6470,16 @@
 				)
 			)
 		)
-		(property "MPN" "M20-9990346"
+		(property "MPN" "PZ254V-11-03P"
 			(at 208.28 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "343168b2-2296-4b73-a50f-f0fe0a3c02f3")
@@ -6406,7 +6500,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:+3V3")
 		(lib_id "power:+3V3")
 		(at 279.4 50.8 0)
 		(unit 1)
@@ -6484,7 +6577,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector_Generic:Conn_01x03")
 		(lib_id "Connector_Generic:Conn_01x03")
 		(at 350.52 190.5 180)
 		(unit 1)
@@ -6522,6 +6614,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 350.52 190.5 0)
@@ -6545,11 +6642,16 @@
 				)
 			)
 		)
-		(property "MPN" "M20-9990346"
+		(property "MPN" "PZ254V-11-03P"
 			(at 350.52 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "2b452533-529e-4892-b7d2-566bd1123e01")
@@ -6570,7 +6672,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Converter_DCDC:TSR_1-2433")
 		(lib_id "Converter_DCDC:TSR_1-2433")
 		(at 83.82 101.6 0)
 		(unit 1)
@@ -6606,6 +6707,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" "http://www.tracopower.com/products/tsr1.pdf"
 			(at 83.82 101.6 0)
@@ -6634,6 +6740,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "b22bcbd6-2f42-49ab-9d70-0eb8a4937046")
@@ -6654,7 +6765,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:VDD")
 		(lib_id "power:VDD")
 		(at 365.76 190.5 0)
 		(unit 1)
@@ -6732,7 +6842,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small")
 		(lib_id "Device:R_Small")
 		(at 294.64 152.4 90)
 		(unit 1)
@@ -6768,6 +6877,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 294.64 152.4 0)
@@ -6791,11 +6905,16 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100RL"
+		(property "MPN" "0603WAF1000T5E"
 			(at 294.64 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "76289304-e5aa-4673-bcfa-d44b6f29f803")
@@ -6813,7 +6932,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:+3V3")
 		(lib_id "power:+3V3")
 		(at 391.16 83.82 0)
 		(unit 1)
@@ -6891,7 +7009,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:PWR_FLAG")
 		(lib_id "power:PWR_FLAG")
 		(at 251.46 157.48 0)
 		(unit 1)
@@ -6969,7 +7086,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 154.94 45.72 0)
 		(unit 1)
@@ -6991,7 +7107,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF 16V"
+		(property "Value" "10uF 50V"
 			(at 157.164 46.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7007,6 +7123,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 154.94 45.72 0)
@@ -7030,11 +7151,16 @@
 				)
 			)
 		)
-		(property "MPN" "GRM31CR61C106KA88L"
+		(property "MPN" "CL31A106KBHNNNE"
 			(at 154.94 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "b93297d0-ad25-4af3-aea0-caec93a650aa")
@@ -7052,7 +7178,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 165.1 109.22 0)
 		(unit 1)
@@ -7074,7 +7199,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF 16V"
+		(property "Value" "100nF 50V"
 			(at 167.324 110.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7090,6 +7215,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 165.1 109.22 0)
@@ -7113,11 +7243,16 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R7BB104"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 165.1 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "4736b73a-301a-48e9-9dd7-8c0f6f7ce522")
@@ -7135,7 +7270,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 48.26 109.22 0)
 		(unit 1)
@@ -7157,7 +7291,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10uF 16V"
+		(property "Value" "10uF 50V"
 			(at 46.036 110.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7173,6 +7307,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 48.26 109.22 0)
@@ -7196,11 +7335,16 @@
 				)
 			)
 		)
-		(property "MPN" "GRM31CR61C106KA88L"
+		(property "MPN" "CL31A106KBHNNNE"
 			(at 48.26 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "acaf9da6-a7f8-4682-bf82-284be75dff20")
@@ -7218,7 +7362,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 114.3 114.3 0)
 		(unit 1)
@@ -7296,7 +7439,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 104.14 215.9 0)
 		(unit 1)
@@ -7374,7 +7516,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 114.3 109.22 0)
 		(unit 1)
@@ -7396,7 +7537,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470uF 6.3V"
+		(property "Value" "470uF 10V"
 			(at 116.524 110.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7412,6 +7553,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 114.3 109.22 0)
@@ -7435,11 +7581,16 @@
 				)
 			)
 		)
-		(property "MPN" "EEE-FK0J471P"
+		(property "MPN" "EEE-FK1A471P"
 			(at 114.3 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "19f22399-97b0-470b-a17b-31ee4506baba")
@@ -7457,7 +7608,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small")
 		(lib_id "Device:R_Small")
 		(at 226.06 43.18 0)
 		(unit 1)
@@ -7495,6 +7645,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 226.06 43.18 0)
@@ -7518,11 +7673,16 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
 			(at 226.06 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "0036ad44-4670-4132-b82c-7efd05f70a27")
@@ -7540,7 +7700,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 154.94 50.8 0)
 		(unit 1)
@@ -7618,7 +7777,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector_Generic:Conn_01x06")
 		(lib_id "Connector_Generic:Conn_01x06")
 		(at 355.6 81.28 180)
 		(unit 1)
@@ -7654,6 +7812,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 355.6 81.28 0)
@@ -7677,11 +7840,16 @@
 				)
 			)
 		)
-		(property "MPN" "M20-9990646"
+		(property "MPN" "PZ254V-11-06P"
 			(at 355.6 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "ffd0fd9c-b85a-48e8-97b0-c92fcf76a3fd")
@@ -7711,7 +7879,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:Polyfuse")
 		(lib_id "Device:Polyfuse")
 		(at 60.96 35.56 90)
 		(unit 1)
@@ -7747,6 +7914,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 60.96 35.56 0)
@@ -7775,6 +7947,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "07596ec0-92a2-46b6-b4ea-22265edca4fe")
@@ -7792,7 +7969,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 165.1 114.3 0)
 		(unit 1)
@@ -7870,7 +8046,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 381 81.28 0)
 		(unit 1)
@@ -7948,7 +8123,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 127 52.07 0)
 		(unit 1)
@@ -8026,7 +8200,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small")
 		(lib_id "Device:R_Small")
 		(at 294.64 195.58 90)
 		(unit 1)
@@ -8062,6 +8235,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 294.64 195.58 0)
@@ -8085,11 +8263,16 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100RL"
+		(property "MPN" "0603WAF1000T5E"
 			(at 294.64 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "fe08ffae-96c0-495c-bde6-f713629dfb0a")
@@ -8107,7 +8290,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small")
 		(lib_id "Device:R_Small")
 		(at 68.58 213.36 0)
 		(unit 1)
@@ -8145,6 +8327,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 68.58 213.36 0)
@@ -8168,11 +8355,16 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0747KL"
+		(property "MPN" "0603WAF4702T5E"
 			(at 68.58 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "caf225ed-cceb-42f6-9400-1ad471701677")
@@ -8190,7 +8382,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:+3V3")
 		(lib_id "power:+3V3")
 		(at 114.3 104.14 0)
 		(unit 1)
@@ -8268,7 +8459,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 139.7 114.3 0)
 		(unit 1)
@@ -8346,7 +8536,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS")
 		(lib_id "Device:D_TVS")
 		(at 127 45.72 90)
 		(unit 1)
@@ -8384,6 +8573,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 127 45.72 0)
@@ -8412,6 +8606,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "9241f1b3-0e15-4459-beda-dd03ff8dbc31")
@@ -8429,7 +8628,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Schottky")
 		(lib_id "Device:D_Schottky")
 		(at 96.52 35.56 180)
 		(unit 1)
@@ -8465,6 +8663,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 96.52 35.56 0)
@@ -8493,6 +8696,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "36a7177d-6b05-4290-9589-f331ea66b333")
@@ -8510,7 +8718,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 104.14 210.82 0)
 		(unit 1)
@@ -8548,6 +8755,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 104.14 210.82 0)
@@ -8571,11 +8783,16 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB103"
+		(property "MPN" "0603B103K500NT"
 			(at 104.14 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "3aed465f-8cb2-412d-8df4-c8504d1ebc02")
@@ -8593,7 +8810,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 180.34 45.72 0)
 		(unit 1)
@@ -8631,6 +8847,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 180.34 45.72 0)
@@ -8659,6 +8880,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "73953074-21d2-44fd-8138-e619c387f4d8")
@@ -8676,7 +8902,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS")
 		(lib_id "Device:D_TVS")
 		(at 325.12 165.1 90)
 		(unit 1)
@@ -8714,6 +8939,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 325.12 165.1 0)
@@ -8742,6 +8972,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "70b15b48-b7ec-43c9-990c-4bdf862ba5a5")
@@ -8759,7 +8994,6 @@
 		)
 	)
 	(symbol
-		(lib_name "RF_Module:ESP32-S3-WROOM-1")
 		(lib_id "RF_Module:ESP32-S3-WROOM-1")
 		(at 279.4 81.28 0)
 		(unit 1)
@@ -8797,6 +9031,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf"
 			(at 279.4 81.28 0)
@@ -8825,6 +9064,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "2eaf1198-2c6a-460c-9c60-dc763ac4b7b3")
@@ -8959,7 +9203,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:PWR_FLAG")
 		(lib_id "power:PWR_FLAG")
 		(at 91.44 114.3 0)
 		(unit 1)
@@ -9037,7 +9280,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 248.92 48.26 0)
 		(unit 1)
@@ -9115,7 +9357,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS")
 		(lib_id "Device:D_TVS")
 		(at 325.12 208.28 90)
 		(unit 1)
@@ -9153,6 +9394,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 325.12 208.28 0)
@@ -9181,6 +9427,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "864022c2-90f7-41e4-bb75-4e769e24030d")
@@ -9198,7 +9449,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 58.42 55.88 0)
 		(unit 1)
@@ -9276,7 +9526,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 325.12 171.45 0)
 		(unit 1)
@@ -9354,7 +9603,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 139.7 109.22 0)
 		(unit 1)
@@ -9376,7 +9624,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF 6.3V"
+		(property "Value" "10uF 50V"
 			(at 141.924 110.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9392,6 +9640,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 139.7 109.22 0)
@@ -9415,11 +9668,16 @@
 				)
 			)
 		)
-		(property "MPN" "GRM31CR60J106ME19L"
+		(property "MPN" "CL31A106KBHNNNE"
 			(at 139.7 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "83b56f8f-5fc8-49dc-8f67-85d1220583d0")
@@ -9437,7 +9695,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:+3V3")
 		(lib_id "power:+3V3")
 		(at 226.06 60.96 0)
 		(unit 1)
