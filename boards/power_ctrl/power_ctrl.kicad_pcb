@@ -953,13 +953,13 @@
 		(uuid "224daf72-0f7d-4c9a-9db0-361a51565ab5")
 		(transform
 			(translate 110 124.5)
-			(rotate 0)
+			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "SOD-882, DFN1006-2, body 1.0 x 0.6 x 0.48mm, pitch 0.65mm, https://assets.nexperia.com/documents/package-information/SOD882.pdf")
 		(tags "Diode SOD882 DFN1006-2")
 		(property "Reference" "D3"
-			(at -63.32 -77.98 0)
+			(at 63.32 77.98 180)
 			(layer "F.SilkS")
 			(uuid "5f37166c-69db-4aee-ba9e-3ee81743196e")
 			(effects
@@ -970,7 +970,7 @@
 			)
 		)
 		(property "Value" "PESD5V0S1UL"
-			(at -63.32 -75.28 0)
+			(at 63.32 75.28 180)
 			(layer "F.Fab")
 			(uuid "ad18d71a-c354-490e-a849-abef585887c4")
 			(effects
@@ -981,7 +981,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -63.32 -76.63 0)
+			(at 63.32 76.63 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -993,8 +993,8 @@
 				)
 			)
 		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode"
-			(at -63.32 -76.63 0)
+		(property "Description" "Zener diode"
+			(at 63.32 76.63 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -1007,7 +1007,7 @@
 			)
 		)
 		(property "MPN" "PESD5V0S1UL,315"
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -1020,7 +1020,7 @@
 			)
 		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
-		(path "/e87c4ec8-cda9-4029-9b6f-98390cabf74f")
+		(path "/7f4f3786-7e92-4600-be93-9ef6c844131b")
 		(sheetname "/")
 		(sheetfile "power_ctrl.kicad_sch")
 		(units
@@ -1202,7 +1202,7 @@
 			(uuid "4049ea29-d363-44b1-974a-9ea1399d76ef")
 		)
 		(fp_text user "${REFERENCE}"
-			(at -0.127 -1.35 0)
+			(at -0.127 -1.35 180)
 			(layer "F.Fab")
 			(uuid "0be83a0a-ddd9-4c9e-b45b-a0532a8530b0")
 			(effects
@@ -1213,7 +1213,7 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.35 0)
+			(at -0.35 0 180)
 			(size 0.3 0.6)
 			(layers "F.Paste")
 			(roundrect_rratio 0.1666666667)
@@ -1221,7 +1221,7 @@
 			(uuid "354ab129-ebed-4d7e-8d38-661bd760f4bc")
 		)
 		(pad "" smd roundrect
-			(at 0.35 0)
+			(at 0.35 0 180)
 			(size 0.3 0.6)
 			(layers "F.Paste")
 			(roundrect_rratio 0.1666666667)
@@ -1229,23 +1229,23 @@
 			(uuid "41cd4d41-f60d-4050-9d9a-106c37099f6f")
 		)
 		(pad "1" smd roundrect
-			(at -0.35 0)
+			(at -0.35 0 180)
 			(size 0.4 0.7)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.125)
-			(net "GND")
-			(pinfunction "A1_1")
+			(net "/ESC_SIG")
+			(pinfunction "K_1")
 			(pintype "passive")
 			(solder_paste_margin -0.05)
 			(uuid "94aa83ad-fbce-4dae-a0b1-3d0328354c45")
 		)
 		(pad "2" smd roundrect
-			(at 0.35 0)
+			(at 0.35 0 180)
 			(size 0.4 0.7)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.125)
-			(net "/ESC_SIG")
-			(pinfunction "A2_2")
+			(net "GND")
+			(pinfunction "A_2")
 			(pintype "passive")
 			(solder_paste_margin -0.05)
 			(uuid "fcc6b3cd-cc25-4a81-8ebd-46ab27ee3c51")
@@ -2167,7 +2167,7 @@
 				(pins "1" "2" "3")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.38 -1.38)
@@ -2915,7 +2915,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Polarized capacitor, small symbol"
 			(at -66.39 -113.075 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2951,8 +2951,8 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
-		(path "/905e8735-1915-471c-8636-ac78ab06e23e")
+		(property ki_fp_filters "CP_*")
+		(path "/fe9d682d-8ef0-471b-a64a-89ff85c1a08c")
 		(sheetname "/")
 		(sheetfile "power_ctrl.kicad_sch")
 		(units
@@ -3775,7 +3775,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.386252 -1.71)
@@ -3904,7 +3904,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Polarized capacitor, small symbol"
 			(at -62.89 -119.225 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3940,8 +3940,8 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
-		(path "/3e4c4112-61ff-4ded-9380-408f869ea354")
+		(property ki_fp_filters "CP_*")
+		(path "/55eb17ca-286b-4160-a263-9535f174afc3")
 		(sheetname "/")
 		(sheetfile "power_ctrl.kicad_sch")
 		(units
@@ -4330,13 +4330,13 @@
 		(uuid "b615f2fd-d658-434c-b582-b9f8539c81da")
 		(transform
 			(translate 110 137.5)
-			(rotate 0)
+			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "SOD-882, DFN1006-2, body 1.0 x 0.6 x 0.48mm, pitch 0.65mm, https://assets.nexperia.com/documents/package-information/SOD882.pdf")
 		(tags "Diode SOD882 DFN1006-2")
 		(property "Reference" "D4"
-			(at -63.32 -88.64 0)
+			(at 63.32 88.64 180)
 			(layer "F.SilkS")
 			(uuid "4acb6ab0-2a34-4ce9-983e-6f413923d866")
 			(effects
@@ -4347,7 +4347,7 @@
 			)
 		)
 		(property "Value" "PESD5V0S1UL"
-			(at -63.32 -85.94 0)
+			(at 63.32 85.94 180)
 			(layer "F.Fab")
 			(uuid "e082dc93-4a0b-4f43-8fcf-b8693a79bce1")
 			(effects
@@ -4358,7 +4358,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -63.32 -87.29 0)
+			(at 63.32 87.29 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -4370,8 +4370,8 @@
 				)
 			)
 		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode"
-			(at -63.32 -87.29 0)
+		(property "Description" "Zener diode"
+			(at 63.32 87.29 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -4384,7 +4384,7 @@
 			)
 		)
 		(property "MPN" "PESD5V0S1UL,315"
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -4397,7 +4397,7 @@
 			)
 		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
-		(path "/f6b4aa46-da6c-4f18-a02d-0cba7dec3a63")
+		(path "/d8eebae1-e546-46c2-82da-c6fe90cdbcec")
 		(sheetname "/")
 		(sheetfile "power_ctrl.kicad_sch")
 		(units
@@ -4579,7 +4579,7 @@
 			(uuid "ef1a6ab1-dbdf-4a9e-8b10-099922020ae2")
 		)
 		(fp_text user "${REFERENCE}"
-			(at -0.127 -1.35 0)
+			(at -0.127 -1.35 180)
 			(layer "F.Fab")
 			(uuid "b25cdb92-3e2c-478e-9cdb-fc1c96feb425")
 			(effects
@@ -4590,7 +4590,7 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.35 0)
+			(at -0.35 0 180)
 			(size 0.3 0.6)
 			(layers "F.Paste")
 			(roundrect_rratio 0.1666666667)
@@ -4598,7 +4598,7 @@
 			(uuid "31affd1b-6ef4-48ea-9395-2154f09ecd76")
 		)
 		(pad "" smd roundrect
-			(at 0.35 0)
+			(at 0.35 0 180)
 			(size 0.3 0.6)
 			(layers "F.Paste")
 			(roundrect_rratio 0.1666666667)
@@ -4606,23 +4606,23 @@
 			(uuid "33437b1d-6ae0-4889-9214-f4670c6f6622")
 		)
 		(pad "1" smd roundrect
-			(at -0.35 0)
+			(at -0.35 0 180)
 			(size 0.4 0.7)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.125)
-			(net "GND")
-			(pinfunction "A1_1")
+			(net "/SERVO_SIG")
+			(pinfunction "K_1")
 			(pintype "passive")
 			(solder_paste_margin -0.05)
 			(uuid "318b021f-0584-4607-9675-d98c3438c90f")
 		)
 		(pad "2" smd roundrect
-			(at 0.35 0)
+			(at 0.35 0 180)
 			(size 0.4 0.7)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.125)
-			(net "/SERVO_SIG")
-			(pinfunction "A2_2")
+			(net "GND")
+			(pinfunction "A_2")
 			(pintype "passive")
 			(solder_paste_margin -0.05)
 			(uuid "57b833bc-31ee-4ce8-9816-5ffe7ee19496")
@@ -5079,7 +5079,7 @@
 				(pins "1" "2" "3" "4" "5" "6")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.38 -1.38)
@@ -5776,13 +5776,13 @@
 		(uuid "f327a6b3-bedf-4f8d-bd79-276914837f22")
 		(transform
 			(translate 129 104)
-			(rotate 0)
+			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "Diode SMA (DO-214AC)")
 		(tags "Diode SMA (DO-214AC)")
 		(property "Reference" "D2"
-			(at -93.32 -57.925 0)
+			(at 93.32 57.925 180)
 			(layer "F.SilkS")
 			(uuid "34670cd8-184a-414e-a75f-1a28c855b04d")
 			(effects
@@ -5793,7 +5793,7 @@
 			)
 		)
 		(property "Value" "SMAJ12A"
-			(at -93.32 -52.825 0)
+			(at 93.32 52.825 180)
 			(layer "F.Fab")
 			(uuid "96f662b4-025a-4889-acee-bfe52a110b4e")
 			(effects
@@ -5804,7 +5804,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -93.32 -55.425 0)
+			(at 93.32 55.425 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -5816,8 +5816,8 @@
 				)
 			)
 		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode"
-			(at -93.32 -55.425 0)
+		(property "Description" "Zener diode"
+			(at 93.32 55.425 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -5830,7 +5830,7 @@
 			)
 		)
 		(property "MPN" "SMAJ12A"
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -5843,7 +5843,7 @@
 			)
 		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
-		(path "/dee7eaac-f1ae-4a0b-9b1c-ec2d375af1d8")
+		(path "/27f19374-0c03-4d81-9b45-5aaa9b0d4242")
 		(sheetname "/")
 		(sheetfile "power_ctrl.kicad_sch")
 		(units
@@ -6025,7 +6025,7 @@
 			(uuid "083f5a83-7923-4acd-b384-2ffd29b7b915")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -2.5 0)
+			(at 0 -2.5 180)
 			(layer "F.Fab")
 			(uuid "5e9aa80f-5fa6-43d5-b19c-51ea3f51a789")
 			(effects
@@ -6036,22 +6036,22 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -2 0)
-			(size 2.5 1.8)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.1388888889)
-			(net "GND")
-			(pinfunction "A1_1")
-			(pintype "passive")
-			(uuid "fb790cc0-0375-4c36-a323-89ff13e3d83a")
-		)
-		(pad "2" smd roundrect
-			(at 2 0)
+			(at -2 0 180)
 			(size 2.5 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1388888889)
 			(net "VIN_PROT")
-			(pinfunction "A2_2")
+			(pinfunction "K_1")
+			(pintype "passive")
+			(uuid "fb790cc0-0375-4c36-a323-89ff13e3d83a")
+		)
+		(pad "2" smd roundrect
+			(at 2 0 180)
+			(size 2.5 1.8)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.1388888889)
+			(net "GND")
+			(pinfunction "A_2")
 			(pintype "passive")
 			(uuid "6cf19095-c47b-4f0b-a875-7d670de2b7ff")
 		)
@@ -7115,7 +7115,7 @@
 				(pins "1" "2" "3")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.38 -1.38)
