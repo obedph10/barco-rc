@@ -1,0 +1,18 @@
+{
+  "kind": "3dp",
+  "name": "Hull Aft Module",
+  "source": "hull_aft.step",
+  "qty": 1,
+  "options": {
+    "process": "sla",
+    "material": "tough_resin",
+    "color": "green"
+  },
+  "features": {
+    "volume_cm3": 127.54,
+    "area_cm2": 834.25,
+    "size_x_mm": 126.34,
+    "size_y_mm": 123.91,
+    "size_z_mm": 79.4
+  }
+}

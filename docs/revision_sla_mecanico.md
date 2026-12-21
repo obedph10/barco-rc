@@ -127,43 +127,38 @@ Umbrales aplicados para SLA en el fab: **≥ 1,2 mm** sin soporte, **≥ 1,0 mm*
 
 ---
 
-## 6. Verificación post-corrección (2026-12-20 — Rev B)
+## 6. Verificación post-corrección (2026-12-20 — Rev B / Rev C final)
 
-Se aplicaron las correcciones estructurales, de sellado IP67, de fabricabilidad SLA y de ajuste interno directamente sobre el diseño paramétrico canónico `mech/barco_rc.sc` y se re-exportaron `mech/barco_rc.step`, `mech/barco_rc.3mf`, `mech/resina_modulo_proa.3mf`, `mech/resina_modulo_centro.3mf`, `mech/resina_modulo_popa.3mf` y `mech/resina_accesorios.3mf`.
+Se aplicaron las correcciones estructurales, de sellado IP67, de fabricabilidad SLA, de holgura 3D real con `power_ctrl.step` y de separación eje/timón directamente sobre el diseño paramétrico canónico `mech/barco_rc.sc`, y se exportaron `mech/barco_rc.step`, `mech/barco_rc.3mf`, los 4 grupos `.3mf` y los **10 archivos individuales monosólido `.step` + `.fab.json`** para fabricación SLA.
 
-> **Veredicto post-corrección: APTO PARA EXPORTACIÓN Y REVISIÓN FINAL DE FABRICACIÓN SLA.**  
-> **0 fallos de timeline** (108 features), **20/20 cuerpos cerrados (manifold)**, **0 interferencias** entre todos los cuerpos estructurales, tapa, junta, soportes, tubos y envolventes de componentes (`inspect.interference`: `count = 0` en los 16 cuerpos estructurales/envolventes + `count = 0` en `Shaft_Tube`/`Rudder_Tube` vs `Hull_Aft`/`Motor_Mount`/`Servo_Mount`).
+> **Veredicto final (Rev C): APTO PARA PEDIDO Y FABRICACIÓN SLA.**  
+> **0 fallos de timeline** (108 features), **20/20 cuerpos cerrados (manifold)**, **0 interferencias** en el ensamblaje completo (`inspect.interference`: `count = 0` en los 18 cuerpos físicos y envolventes, incluidos `Shaft_Tube` y `Rudder_Tube`), y **`0,000000 mm³`** de intersección booleana 3D en FreeCAD entre el STEP real de `power_ctrl` (`kicad-cli pcb export step --subst-models`) y tanto `electronics_box.step` como `electronics_lid.step`.
 
 ### 6.1 Resumen antes / después por bloqueante
 
 | # | Bloqueante original | Estado anterior | Corrección aplicada en `barco_rc.sc` | Estado actual |
 |---|---|---|---|---|
-| 1 | Pared `0,51 mm` en quilla popa (`Hull_Aft` / `Shaft_Bore`) | **FAIL** | Añadido jefe moldeado `Stern_Shaft_Boss` (`Ø18,0 mm`, `L = 75 mm`, alineado al eje `8,53°`) + `Rudder_Keel_Boss` (`Ø16,0 mm`). Pared mínima uniforme de **`2,85 mm`** alrededor del taladro `Ø12,3 mm`. | **PASS** |
+| 1 | Pared `0,51 mm` en quilla popa (`Hull_Aft` / `Shaft_Bore`) | **FAIL** | Añadido jefe moldeado `Stern_Shaft_Boss` (`Ø18,0 mm`, `L = 75 mm`, alineado al eje `8,53°`) + `Rudder_Keel_Boss` (`Ø16,0 mm`). Pared mínima uniforme de **`2,85 mm`** alrededor de los taladros `Ø12,3 mm` y `Ø10,3 mm`. | **PASS** |
 | 2 | Piel ciega `1,00 mm` en `Hatch_Lid` sobre taladros y respiradero | **FAIL** | Eliminado `Lid_Reinforcement` redundante; `Hatch_Lid` ahora es placa monolítica `lid_total_t = 4,0 mm` (`Z = 74..78 mm`, `238 × 106 mm`) con **10 taladros pasantes `Ø3,4 mm`** y respiradero pasante **`Ø12,0 mm`** (`Z = 73..80 mm`). | **PASS** |
 | 3 | Aristas agudas en proa (`4,77°`) y popa (`7,67°`) | **FAIL** | `Outer_Bow` ensanchado a proa roma (`±4,5 mm` en `Z = 12..35`, `±4,0 mm` en `Z = 65`); `resina_modulo_proa.3mf` exporta con **0 avisos de malla**. En popa, `Stern_Shaft_Boss` ofrece cara de salida perpendicular (`90°`). | **PASS** |
 | 4 | Junta VMQ sin ranura, interferencia y solo 4 tornillos | **FAIL** | Tallada ranura continua **`3,10 mm` ancho × `1,95 mm` prof.** (`Z = 72,05..74,0 mm`) en brazola (`223,2 × 91,2 mm`) para cordón VMQ `Ø2,5 mm` (compresión 22 %). Añadidos **10 jefes M3** (`Ø9,2 mm`) fuera de la junta (pared `≥ 2,10 mm`, paso `56,0–56,6 mm ≤ 60 mm`) con taladros ciegos `Ø4,6 × 7,0 mm` para insertos térmicos. `Gasket` ajustada a `2,5 × 1,95 mm` con **0 interferencia**. | **PASS** |
 | 5 | `Hull_*` y `Deck_*` separados + `Joiner_*` flotantes | **FAIL** | Fusión booleana en 3 sólidos imprimibles (`Hull_Bow`, `Hull_Center`, `Hull_Aft`); eliminados los 4 `Joiner_*` flotantes; añadidos **6 alojamientos triangulares de centrado** (`Ø3,25 mm`, holgura epoxi `0,25 mm` para pasadores `Ø3,0 mm`) en `X = ±70 mm` (`Y = ±42,3, Z = 68,0` en brazola y `Y = 0, Z = 6,0` en jefes de quilla). | **PASS** |
-| 6 | Pasos `Shaft_Tube` / `Rudder_Tube` con interferencia `4,0 mm` y sin taladro en `Deck_Aft` | **FAIL** | `Shaft_Bore` y `Rudder_Bore` restringidos a sus tubos; nuevos taladros pasantes **`Ø12,3 mm`** (`Shaft_Hull_Bore`) y **`Ø10,3 mm`** (`Rudder_Hull_Deck_Bore`, atraviesa casco y cubierta) con holgura SLA `+0,30 mm` (**0 interferencia**). | **PASS** |
-| 7 | Ajuste interno (`Electronics_Box`, `Battery_Tray`, `Servo_Mount`, `Motor_Mount`, `Prop_Guard`) | **FAIL** | Eliminado `ENV_Receiver`; `Electronics_Box`/`Lid` desplazados `-6 mm` en X (`X = 26..102`, libre de cubierta y extraíble por escotilla) y elevados (`Z = 34..70 mm`) con **2 carriles internos de soporte PCB** a **`Z = 48,5 mm`** (`+5,16 mm` sobre línea de flotación `43,34 mm`); `ENV_ESC` desplazado a `X = -31..+21` (`6 mm` libre); `Battery_Tray` elevada a `Z = 11,5..22,5 mm` y desplazada `+15 mm` en X (`11,8 mm` entre `ENV_Battery` y `ENV_Motor`, **0 interferencia** con casco); `Servo_Mount`/`ENV_Servo` reubicados a `X = -125, Y = 21,5, Z = 19..63 mm` (**0 interferencia**); `Motor_Mount` ajustado a `44 × 38 mm`, cuna `Ø31,0 mm` en `Z = 28 mm` (**0 interferencia**, malla limpia); `Prop_Guard + Guard_Strut_L/R` fusionados en **1 sólido**. | **PASS** |
-| 8 | Exportaciones `.3mf` desactualizadas | **FAIL** | Re-exportados `barco_rc.step`, `barco_rc.3mf`, `resina_modulo_proa.3mf`, `resina_modulo_centro.3mf`, `resina_modulo_popa.3mf` y `resina_accesorios.3mf` sincronizados con `barco_rc.sc`. | **PASS** |
+| 6 | Pasos `Shaft_Tube` / `Rudder_Tube` con interferencia `4,0 mm` y cruce en `X = -168, Y = 0` | **FAIL** | `Shaft_Bore` y `Rudder_Bore` restringidos a sus tubos; taladros pasantes **`Ø12,3 mm`** (`Shaft_Hull_Bore`) y **`Ø10,3 mm`** (`Rudder_Hull_Deck_Bore`, atraviesa casco y cubierta) con holgura SLA `+0,30 mm`. En Rev C, `Rudder_Tube`, `Rudder_Keel_Boss` (`Ø16 mm`, `Z = 7..19 mm`, pared `2,85 mm`) y `Rudder_Hull_Deck_Bore` reubicados a **`X = -168 mm, Y = +18,0 mm`** (estribor, alineado con `ENV_Servo` en `Y = +21,5 mm`): **`7,00 mm`** de holgura tubo-a-tubo respecto a `Shaft_Tube`, **`22,0 mm`** respecto a `Prop_Guard` y **`19,0 mm`** respecto a `ENV_Servo` (**0 interferencia**). | **PASS** |
+| 7 | Ajuste interno y colisión de pin THT `J4` en `Electronics_Box` | **FAIL** | Eliminado `ENV_Receiver`; `Electronics_Box`/`Lid` en `X = 26..102, Z = 34..70 mm` (`+5,16 mm` sobre flotación `43,34 mm`). En Rev C, carriles internos `PCB_Support_Rail_L/R` estrechados de `7,0 mm` a **`6,0 mm`** (`Y = -14,5..-8,5` y `Y = +28,5..+34,5`, repisa de `1,5 mm` por borde bajo la PCB a `Z = 48,5 mm`): comprobación booleana 3D FreeCAD con `power_ctrl.step` real = **`0,000000 mm³`** contra `electronics_box.step` y **`0,000000 mm³`** contra `electronics_lid.step` (`6,61 mm` libres bajo tapa, `9,20 mm` libres bajo el pin THT más bajo). `Battery_Tray`, `Servo_Mount`, `Motor_Mount` y `Prop_Guard` (fusionado) con **0 interferencia**. | **PASS** |
+| 8 | Exportaciones `.3mf` desactualizadas y falta de `.step` + `.fab.json` individuales | **FAIL** | Re-exportados `barco_rc.step`, `barco_rc.3mf`, `resina_*.3mf` y los **10 archivos individuales monosólido `.step` + `.fab.json`** en `mech/` (excluidos `Shaft_Tube` y `Rudder_Tube` por ser tubos metálicos comerciales). | **PASS** |
 
-*(Nota residual: `Shaft_Tube` y `Rudder_Tube` comparten `Y = 0` en el diseño original y se cruzan en `X = -168 mm`; si se montan tubos metálicos comerciales, desplazar el timón a popa de la hélice o ajustar `X` del timón antes de fabricar el hardware metálico.)*
+### 6.2 Métricas finales y archivos `.fab.json` (`barco_rc.sc` Rev C, densidad `1,29 g/cm³`)
 
-### 6.2 Métricas post-corrección (`barco_rc.sc` Rev B, densidad `1,29 g/cm³`)
-
-| Cuerpo imprimible | Cerrado | Volumen (`cm³`) | Área (`cm²`) | Masa (`g`) | Dimensiones X × Y × Z (`mm`) |
-|---|---|---:|---:|---:|---|
-| `Hull_Bow` (casco + cubierta proa) | Sí | `114.74` | `668.75` | `148.01` | `125.00 × 128.79 × 74.00` |
-| `Hull_Center` (casco + cubierta centro) | Sí | `106.28` | `795.04` | `137.10` | `140.00 × 131.38 × 74.00` |
-| `Hull_Aft` (casco + cubierta popa) | Sí | `126.14` | `825.82` | `162.73` | `126.34 × 123.91 × 79.40` |
-| `Hatch_Lid` | Sí | `103.36` | `542.90` | `133.34` | `238.00 × 106.00 × 7.00` |
-| `Battery_Tray` | Sí | `30.67` | `223.14` | `39.57` | `144.00 × 57.00 × 11.00` |
-| `Electronics_Box` (con carriles PCB) | Sí | `40.10` | `238.42` | `51.73` | `74.00 × 54.00 × 33.00` |
-| `Electronics_Lid` | Sí | `12.77` | `93.04` | `16.47` | `76.00 × 56.00 × 3.00` |
-| `Motor_Mount` | Sí | `9.17` | `44.48` | `11.83` | `10.00 × 44.00 × 38.00` |
-| `Servo_Mount` | Sí | `4.32` | `27.12` | `5.57` | `45.00 × 24.00 × 4.00` |
-| `Prop_Guard` (fusionado con puntales) | Sí | `5.36` | `41.99` | `6.92` | `30.00 × 50.00 × 50.00` |
-| `Shaft_Tube` *(preferible latón/inox)* | Sí | `6.60` | `67.23` | `8.51` | `105.62 × 12.00 × 27.44` |
-| `Rudder_Tube` *(preferible latón/inox)* | Sí | `3.77` | `38.70` | `4.86` | `10.00 × 10.00 × 75.00` |
-| **Total imprimible (12 cuerpos)** | **12/12** | **`563.28`** | — | **`726.63`** | *(antes: `533.84 cm³` / `688.65 g`)* |
-| **Total SLA sin tubos metálicos (10 cuerpos)** | **10/10** | **`552.92`** | — | **`713.26`** | — |
+| Archivo `.step` / `.fab.json` | Material SLA (`color`) | Sólidos | Volumen (`cm³`) | Área (`cm²`) | Masa (`g`) | Dimensiones ordenadas `size_x × size_y × size_z` (`mm`) |
+|---|---|---:|---:|---:|---:|---|
+| `hull_bow.step` / `.fab.json` | `tough_resin` (`green`) | 1 | `114.74` | `668.75` | `148.01` | `128.79 × 125.00 × 74.00` |
+| `hull_center.step` / `.fab.json` | `tough_resin` (`green`) | 1 | `106.28` | `795.04` | `137.10` | `140.00 × 131.38 × 74.00` |
+| `hull_aft.step` / `.fab.json` | `tough_resin` (`green`) | 1 | `127.54` | `834.25` | `164.53` | `126.34 × 123.91 × 79.40` |
+| `hatch_lid.step` / `.fab.json` | `tough_resin` (`green`) | 1 | `103.36` | `542.90` | `133.33` | `238.00 × 106.00 × 7.00` |
+| `battery_tray.step` / `.fab.json` | `tough_resin` (`green`) | 1 | `30.67` | `223.14` | `39.56` | `144.00 × 57.00 × 11.00` |
+| `electronics_box.step` / `.fab.json` | `tough_resin` (`green`) | 1 | `38.72` | `237.96` | `49.95` | `74.00 × 54.00 × 33.00` |
+| `electronics_lid.step` / `.fab.json` | `tough_resin` (`green`) | 1 | `12.77` | `93.04` | `16.47` | `76.00 × 56.00 × 3.00` |
+| `motor_mount.step` / `.fab.json` | `high_temp_resin` (`yellow`) | 1 | `9.17` | `44.48` | `11.83` | `44.00 × 38.00 × 10.00` |
+| `servo_mount.step` / `.fab.json` | `tough_resin` (`green`) | 1 | `4.32` | `27.12` | `5.57` | `45.00 × 24.00 × 4.00` |
+| `prop_guard.step` / `.fab.json` | `tough_resin` (`green`) | 1 | `5.36` | `41.99` | `6.91` | `50.00 × 50.00 × 30.00` |
+| **Total SLA a fabricar (10 piezas)** | — | **10/10** | **`552.93`** | — | **`713.28`** | *(Sin `.fab.json` para `Shaft_Tube` / `Rudder_Tube` metálicos)* |

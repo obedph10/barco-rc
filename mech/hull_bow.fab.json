@@ -1,0 +1,18 @@
+{
+  "kind": "3dp",
+  "name": "Hull Bow Module",
+  "source": "hull_bow.step",
+  "qty": 1,
+  "options": {
+    "process": "sla",
+    "material": "tough_resin",
+    "color": "green"
+  },
+  "features": {
+    "volume_cm3": 114.74,
+    "area_cm2": 668.75,
+    "size_x_mm": 128.79,
+    "size_y_mm": 125.0,
+    "size_z_mm": 74.0
+  }
+}

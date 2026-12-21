@@ -1,0 +1,18 @@
+{
+  "kind": "3dp",
+  "name": "Hull Center Module",
+  "source": "hull_center.step",
+  "qty": 1,
+  "options": {
+    "process": "sla",
+    "material": "tough_resin",
+    "color": "green"
+  },
+  "features": {
+    "volume_cm3": 106.28,
+    "area_cm2": 795.04,
+    "size_x_mm": 140.0,
+    "size_y_mm": 131.38,
+    "size_z_mm": 74.0
+  }
+}
