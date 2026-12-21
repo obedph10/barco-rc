@@ -12542,7 +12542,7 @@
 	(zone
 		(net "GND")
 		(layer "B.Cu")
-		(uuid "1b66d6d3-d0c4-4e73-8cff-a4adfea06d73")
+		(uuid "223ce8d9-fff0-4a3a-a59b-fc5b2199e695")
 		(name "GND_PLANE_B")
 		(hatch edge 0)
 		(connect_pads
