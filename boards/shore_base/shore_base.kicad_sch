@@ -12173,7 +12173,7 @@
 		(dnp no)
 		(uuid "ae07156f-b89b-4d74-84b3-9560f13e8a0f")
 		(property "Reference" "C10"
-			(at 114.554 193.802 0)
+			(at 117.475 193.675 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12184,7 +12184,7 @@
 			)
 		)
 		(property "Value" "100uF 16V"
-			(at 114.554 197.612 0)
+			(at 117.475 196.215 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
