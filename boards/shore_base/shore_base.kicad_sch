@@ -5615,6 +5615,12 @@
 		(uuid "ba5b4fe9-012f-4008-9ecb-b63dc6abf83e")
 	)
 	(junction
+		(at 226.06 205.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bfe78c9b-c411-4fb6-8468-2a08a0b4966c")
+	)
+	(junction
 		(at 76.2 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5637,6 +5643,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e5800e48-bac1-4761-aa5d-897201ac411f")
+	)
+	(junction
+		(at 215.9 205.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f19a68bb-dcde-47d7-a3a4-b61011eecec8")
 	)
 	(junction
 		(at 73.66 55.88)
@@ -6112,16 +6124,6 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 218.44) (xy 213.36 223.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4b8d4c63-69f7-4158-bb77-6713dbd75808")
-	)
-	(wire
-		(pts
 			(xy 236.22 45.72) (xy 236.22 43.18)
 		)
 		(stroke
@@ -6159,6 +6161,16 @@
 			(type default)
 		)
 		(uuid "4e402316-a3ac-4658-ade1-2d77f69041fe")
+	)
+	(wire
+		(pts
+			(xy 226.06 203.2) (xy 226.06 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f6c9931-d329-4da4-aff0-ee4f51e50e7a")
 	)
 	(wire
 		(pts
@@ -6372,6 +6384,16 @@
 	)
 	(wire
 		(pts
+			(xy 215.9 203.2) (xy 215.9 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d4f8b4f-df6b-4f0c-969c-bb601b6ecece")
+	)
+	(wire
+		(pts
 			(xy 284.48 71.12) (xy 281.94 71.12)
 		)
 		(stroke
@@ -6379,16 +6401,6 @@
 			(type default)
 		)
 		(uuid "6e1b0342-0871-43c8-b957-1b0a4fc40b28")
-	)
-	(wire
-		(pts
-			(xy 223.52 218.44) (xy 223.52 223.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6e7e43a9-8b54-4082-9dfa-9adba8143272")
 	)
 	(wire
 		(pts
@@ -8170,7 +8182,7 @@
 	(symbol
 		(lib_name "Device:D_Zener")
 		(lib_id "Device:D_Zener")
-		(at 111.76 68.58 270)
+		(at 114.3 53.34 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8180,7 +8192,7 @@
 		(dnp no)
 		(uuid "09e8fbb6-169f-4199-ac91-ad151b373ba6")
 		(property "Reference" "D1"
-			(at 111.76 66.04 0)
+			(at 114.3 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8190,7 +8202,7 @@
 			)
 		)
 		(property "Value" "SMAJ5.0A"
-			(at 111.76 71.12 0)
+			(at 114.3 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8200,13 +8212,13 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 111.76 68.58 0)
+			(at 114.3 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
 		)
 		(property "Datasheet" ""
-			(at 111.76 68.58 0)
+			(at 114.3 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8217,7 +8229,7 @@
 			)
 		)
 		(property "Description" "Zener diode"
-			(at 111.76 68.58 0)
+			(at 114.3 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8228,7 +8240,7 @@
 			)
 		)
 		(property "MPN" "SMAJ5.0A"
-			(at 111.76 68.58 0)
+			(at 114.3 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -12149,7 +12161,7 @@
 	(symbol
 		(lib_name "Device:C_Polarized_Small")
 		(lib_id "Device:C_Polarized_Small")
-		(at 111.76 210.82 0)
+		(at 114.3 195.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12159,7 +12171,7 @@
 		(dnp no)
 		(uuid "ae07156f-b89b-4d74-84b3-9560f13e8a0f")
 		(property "Reference" "C10"
-			(at 112.014 209.042 0)
+			(at 114.554 193.802 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12170,7 +12182,7 @@
 			)
 		)
 		(property "Value" "100uF 16V"
-			(at 112.014 212.852 0)
+			(at 114.554 197.612 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12181,13 +12193,13 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.4"
-			(at 111.76 210.82 0)
+			(at 114.3 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
 		)
 		(property "Datasheet" ""
-			(at 111.76 210.82 0)
+			(at 114.3 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12198,7 +12210,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor, small symbol"
-			(at 111.76 210.82 0)
+			(at 114.3 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12209,7 +12221,7 @@
 			)
 		)
 		(property "MPN" "RVT100UF16V67RV0016"
-			(at 111.76 210.82 0)
+			(at 114.3 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -12983,7 +12995,7 @@
 	(symbol
 		(lib_name "Switch:SW_Push_Dual")
 		(lib_id "Switch:SW_Push_Dual")
-		(at 218.44 220.98 0)
+		(at 220.98 205.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12993,7 +13005,7 @@
 		(dnp no)
 		(uuid "ca0636a0-04a4-4120-9bc9-88662ccff999")
 		(property "Reference" "SW1"
-			(at 218.44 213.36 0)
+			(at 220.98 198.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13003,7 +13015,7 @@
 			)
 		)
 		(property "Value" "ARM_BTN"
-			(at 218.44 227.33 0)
+			(at 220.98 212.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13013,13 +13025,13 @@
 			)
 		)
 		(property "Footprint" "shore_base_local:SW_SMD_4P_KH-6X6X5H-STM"
-			(at 218.44 220.98 0)
+			(at 220.98 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
 		)
 		(property "Datasheet" ""
-			(at 218.44 220.98 0)
+			(at 220.98 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13030,7 +13042,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, symbol, four pins"
-			(at 218.44 220.98 0)
+			(at 220.98 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13041,7 +13053,7 @@
 			)
 		)
 		(property "MPN" "KH-6X6X5H-STM"
-			(at 218.44 220.98 0)
+			(at 220.98 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
