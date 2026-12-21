@@ -1,0 +1,6 @@
+{
+  "project": "boards/power_ctrl/power_ctrl.kicad_pro",
+  "mechShow": [
+    "mech/barco_rc.step"
+  ]
+}
