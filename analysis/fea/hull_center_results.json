@@ -1,0 +1,55 @@
+{
+  "part": "Hull_Center (Rev B)",
+  "element_type": "C3D10",
+  "nodes": 33254,
+  "elements_c3d10": 17395,
+  "fixed_nodes": 1268,
+  "pressure_faces": 2382,
+  "pressure_kPa": 15.0,
+  "solve_time_s": 6.59,
+  "reaction_force_N": [
+    -2.234278,
+    -0.03212504,
+    -264.6156
+  ],
+  "max_disp_mag_mm": 0.0873,
+  "max_disp_xyz_mm": [
+    0.0002,
+    -0.019,
+    0.0852
+  ],
+  "max_disp_loc_mm": [
+    7.03,
+    25.28,
+    9.87
+  ],
+  "max_uz_mm": 0.0852,
+  "max_uz_loc_mm": [
+    7.03,
+    25.28,
+    9.87
+  ],
+  "max_uy_mm": 0.0211,
+  "max_uy_loc_mm": [
+    2.26,
+    62.37,
+    47.1
+  ],
+  "max_von_mises_global_MPa": 1.946,
+  "max_von_mises_global_loc_mm": [
+    -5.54,
+    -1.8,
+    3.49
+  ],
+  "max_von_mises_midspan_MPa": 1.946,
+  "max_von_mises_midspan_loc_mm": [
+    -5.54,
+    -1.8,
+    3.49
+  ],
+  "von_mises_p99_MPa": 1.273,
+  "von_mises_p995_MPa": 1.346,
+  "yield_strength_MPa": 45.0,
+  "safety_factor_global": 23.12,
+  "safety_factor_midspan": 23.12
+}

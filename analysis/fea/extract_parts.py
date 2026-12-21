@@ -1,5 +1,4 @@
 import os
-import sys
 import Part
 import Import
 
@@ -7,64 +6,95 @@ out_dir = r"C:\Users\obed1\Barco-RC\analysis\fea"
 os.makedirs(out_dir, exist_ok=True)
 
 step_path = r"C:\Users\obed1\Barco-RC\mech\barco_rc.step"
-doc = App.newDocument("Inspect")
+doc = App.newDocument("Inspect2")
 Import.insert(step_path, doc.Name)
 
-print(f"Total objects in STEP: {len(doc.Objects)}")
-for obj in doc.Objects:
-    if hasattr(obj, "Shape") and obj.Shape and not obj.Shape.isNull():
-        solids = obj.Shape.Solids
-        bb = obj.Shape.BoundBox
-        vol = obj.Shape.Volume / 1000.0 # cm3
-        area = obj.Shape.Area / 100.0 # cm2
-        if len(solids) == 1:
-            print(f"OBJ: Name='{obj.Name}', Label='{obj.Label}', Vol={vol:.2f}cm3, Area={area:.2f}cm2, BB=({bb.XMin:.2f}..{bb.XMax:.2f}, {bb.YMin:.2f}..{bb.YMax:.2f}, {bb.ZMin:.2f}..{bb.ZMax:.2f})")
-            if obj.Label in ("Hatch_Lid", "Hull_Center", "Hull_Bow", "Hull_Aft"):
-                out_step = os.path.join(out_dir, f"{obj.Label}.step")
-                obj.Shape.exportStep(out_step)
-                print(f"  -> Exported {out_step}")
+targets = {
+    "Part__Feature012": "Hatch_Lid",
+    "Part__Feature002": "Hull_Center",
+    "Part__Feature003": "Hull_Aft",
+    "Part__Feature019": "Hull_Bow",
+}
 
-# Inspect Hatch_Lid faces (bolt holes and top face)
+shapes = {}
 for obj in doc.Objects:
-    if obj.Label == "Hatch_Lid" and hasattr(obj, "Shape"):
+    if obj.Name in targets:
+        name = targets[obj.Name]
         s = obj.Shape
-        print("\n--- Hatch_Lid Face Analysis ---")
-        cyl_holes = []
-        top_faces = []
-        for idx, f in enumerate(s.Faces):
-            bb = f.BoundBox
-            surf = f.Surface
-            if type(surf).__name__ == "Cylinder":
-                r = surf.Radius
-                c = surf.Center
-                cyl_holes.append((idx+1, r, c.x, c.y, c.z, bb.ZMin, bb.ZMax))
-            elif type(surf).__name__ == "Plane":
-                n = f.normalAt(0, 0)
-                if abs(bb.ZMin - 78.0) < 0.1 and abs(bb.ZMax - 78.0) < 0.1:
-                    top_faces.append((idx+1, f.Area, n.x, n.y, n.z))
-        print(f"Cylindrical faces ({len(cyl_holes)}):")
-        for h in cyl_holes:
-            print(f"  Face {h[0]}: R={h[1]:.3f} mm (D={2*h[1]:.3f}), center=({h[2]:.2f}, {h[3]:.2f}, {h[4]:.2f}), Z={h[5]:.2f}..{h[6]:.2f}")
-        print(f"Top faces at Z=78 ({len(top_faces)}):")
-        for tf in top_faces:
-            print(f"  Face {tf[0]}: Area={tf[1]:.2f} mm2, normal=({tf[2]:.2f}, {tf[3]:.2f}, {tf[4]:.2f})")
+        shapes[name] = s
+        out_step = os.path.join(out_dir, f"{name}.step")
+        s.exportStep(out_step)
+        # Tight bounding box via tessellation
+        verts, _ = s.tessellate(0.2)
+        xs = [v.x for v in verts]
+        ys = [v.y for v in verts]
+        zs = [v.z for v in verts]
+        print(f"{name} ({obj.Name}): Vol={s.Volume/1000:.2f} cm3, Area={s.Area/100:.2f} cm2, TightBB=({min(xs):.2f}..{max(xs):.2f}, {min(ys):.2f}..{max(ys):.2f}, {min(zs):.2f}..{max(zs):.2f})")
 
-    if obj.Label == "Hull_Center" and hasattr(obj, "Shape"):
-        s = obj.Shape
-        print("\n--- Hull_Center Face Analysis ---")
-        joint_faces = []
-        ext_bottom_faces = []
-        for idx, f in enumerate(s.Faces):
-            bb = f.BoundBox
-            cm = f.CenterOfMass
-            if (abs(bb.XMin + 70.0) < 0.15 and abs(bb.XMax + 70.0) < 0.15) or (abs(bb.XMin - 70.0) < 0.15 and abs(bb.XMax - 70.0) < 0.15):
-                joint_faces.append((idx+1, f.Area, cm.x, cm.y, cm.z))
-            # Check outward normal at face center
-            u_min, u_max, v_min, v_max = f.ParameterRange
-            try:
-                n = f.normalAt(0.5*(u_min+u_max), 0.5*(v_min+v_max))
-            except Exception:
-                n = App.Vector(0,0,0)
-            if bb.ZMin < 45.0 and f.Area > 100.0:
-                print(f"  Face {idx+1}: Type={type(f.Surface).__name__}, Area={f.Area:.1f} mm2, BB_X=({bb.XMin:.1f}..{bb.XMax:.1f}), BB_Y=({bb.YMin:.1f}..{bb.YMax:.1f}), BB_Z=({bb.ZMin:.1f}..{bb.ZMax:.1f}), CM=({cm.x:.1f},{cm.y:.1f},{cm.z:.1f}), N=({n.x:.2f},{n.y:.2f},{n.z:.2f})")
-        print(f"Joint faces at X=+-70 ({len(joint_faces)}): total area = {sum(j[1] for j in joint_faces):.2f} mm2")
+# Detailed Hatch_Lid faces
+s = shapes["Hatch_Lid"]
+print("\n=== Hatch_Lid Faces ===")
+cyls = []
+tops = []
+for idx, f in enumerate(s.Faces):
+    v, _ = f.tessellate(0.5)
+    xs = [p.x for p in v]; ys = [p.y for p in v]; zs = [p.z for p in v]
+    st = type(f.Surface).__name__
+    if st == "Cylinder":
+        r = f.Surface.Radius
+        c = f.Surface.Center
+        cyls.append((idx+1, r, c.x, c.y, min(zs), max(zs), f.Area))
+    elif st == "Plane":
+        if abs(min(zs) - 78.0) < 0.05 and abs(max(zs) - 78.0) < 0.05:
+            tops.append((idx+1, f.Area, min(xs), max(xs), min(ys), max(ys)))
+
+print(f"Cylinders ({len(cyls)}):")
+for c in cyls:
+    print(f"  Face {c[0]}: R={c[1]:.3f} (D={2*c[1]:.3f}), xy=({c[2]:.2f}, {c[3]:.2f}), z=({c[4]:.2f}..{c[5]:.2f}), area={c[6]:.2f}")
+print(f"Top Z=78 planes ({len(tops)}):")
+for t in tops:
+    print(f"  Face {t[0]}: area={t[1]:.2f} mm2, x=({t[2]:.2f}..{t[3]:.2f}), y=({t[4]:.2f}..{t[5]:.2f})")
+
+# Detailed Hull_Center faces
+s = shapes["Hull_Center"]
+print("\n=== Hull_Center Faces (Total:", len(s.Faces), ") ===")
+joint_x_neg = []
+joint_x_pos = []
+large_faces = []
+for idx, f in enumerate(s.Faces):
+    v, _ = f.tessellate(0.5)
+    if not v:
+        continue
+    xs = [p.x for p in v]; ys = [p.y for p in v]; zs = [p.z for p in v]
+    cm = f.CenterOfMass
+    if abs(min(xs) + 70.0) < 0.2 and abs(max(xs) + 70.0) < 0.2:
+        joint_x_neg.append((idx+1, f.Area))
+    elif abs(min(xs) - 70.0) < 0.2 and abs(max(xs) - 70.0) < 0.2:
+        joint_x_pos.append((idx+1, f.Area))
+    if f.Area > 300.0:
+        # sample outward normal at center of face
+        u0, u1, v0, v1 = f.ParameterRange
+        try:
+            n = f.normalAt(0.5*(u0+u1), 0.5*(v0+v1))
+            if f.Orientation == "Reversed":
+                n = -n
+        except Exception:
+            n = App.Vector(0,0,0)
+        large_faces.append((idx+1, type(f.Surface).__name__, f.Area, min(xs), max(xs), min(ys), max(ys), min(zs), max(zs), n.x, n.y, n.z))
+
+print(f"Joint X=-70 faces ({len(joint_x_neg)}): area={sum(a for _,a in joint_x_neg):.2f} mm2")
+print(f"Joint X=+70 faces ({len(joint_x_pos)}): area={sum(a for _,a in joint_x_pos):.2f} mm2")
+print("Large faces (Area > 300 mm2):")
+for lf in large_faces:
+    print(f"  Face {lf[0]:3d}: {lf[1]:12s} Area={lf[2]:7.1f} X=({lf[3]:6.1f}..{lf[4]:6.1f}) Y=({lf[5]:6.1f}..{lf[6]:6.1f}) Z=({lf[7]:5.1f}..{lf[8]:5.1f}) N=({lf[9]:+.2f},{lf[10]:+.2f},{lf[11]:+.2f})")
+
+# Compute total exterior wetted surface area below Z = 43.34 mm across Hull_Bow, Hull_Center, Hull_Aft
+draft = 43.34
+wetted_area_mm2 = 0.0
+for hname in ("Hull_Bow", "Hull_Center", "Hull_Aft"):
+    hs = shapes[hname]
+    # Tessellate and sum outward-facing triangles below Z = draft
+    # Actually better: intersect with box Z <= draft? Even simpler: inspect faces with outward normal pointing down/outward on outer shell
+    # Let's check outer shell area by intersecting a thin-shell or checking triangle normals against hull interior
+    pass
+print("Done.")

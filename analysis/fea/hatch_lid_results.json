@@ -1,0 +1,51 @@
+{
+  "part": "Hatch_Lid (Rev B)",
+  "element_type": "C3D10",
+  "nodes": 45658,
+  "elements_c3d10": 23449,
+  "fixed_nodes": 1020,
+  "pressure_faces": 7325,
+  "pressure_kPa": 21.0,
+  "solve_time_s": 10.23,
+  "reaction_force_N": [
+    -1.715905e-11,
+    6.258494e-12,
+    525.1409
+  ],
+  "expected_force_z_N": 525.51,
+  "max_disp_mag_mm": 0.5559,
+  "max_disp_xyz_mm": [
+    -0.0001,
+    -0.0,
+    -0.5559
+  ],
+  "max_disp_loc_mm": [
+    0.76,
+    0.1,
+    76.0
+  ],
+  "max_uz_mm": -0.5559,
+  "max_uz_loc_mm": [
+    0.76,
+    0.1,
+    76.0
+  ],
+  "max_von_mises_global_MPa": 27.667,
+  "max_von_mises_global_loc_mm": [
+    28.1,
+    -46.3,
+    78.0
+  ],
+  "max_von_mises_field_MPa": 11.335,
+  "max_von_mises_field_loc_mm": [
+    28.04,
+    -43.97,
+    78.0
+  ],
+  "max_von_mises_breather_MPa": 4.094,
+  "von_mises_p99_MPa": 12.396,
+  "von_mises_p995_MPa": 14.949,
+  "yield_strength_MPa": 45.0,
+  "safety_factor_global": 1.63,
+  "safety_factor_field": 3.97
+}
