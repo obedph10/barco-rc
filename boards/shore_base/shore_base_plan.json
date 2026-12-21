@@ -16,7 +16,7 @@
         {"ref": "J1", "lib": "Connector:USB_C_Receptacle_USB2.0_16P", "value": "USB_C_PWR_5V", "at": [-34, 0], "fp": "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12", "mpn": "TYPE-C-31-M-12", "text": "above"},
         {"ref": "R1", "lib": "Device:R_Small_US", "value": "5.1k", "at": [-2, 4], "fp": "Resistor_SMD:R_0603_1608Metric", "mpn": "0603WAF5101T5E", "text": "right"},
         {"ref": "R2", "lib": "Device:R_Small_US", "value": "5.1k", "at": [-14, 4], "fp": "Resistor_SMD:R_0603_1608Metric", "mpn": "0603WAF5101T5E", "text": "left"},
-        {"ref": "F1", "lib": "Device:Polyfuse", "value": "1.5A 16V", "at": [-6, -18], "rot": 90, "fp": "Fuse:Fuse_1206_3216Metric", "mpn": "BSMD1206-150-16V", "text": "above"},
+        {"ref": "F1", "lib": "Device:Polyfuse", "value": "1.5A 16V", "at": [0, -18], "rot": 90, "fp": "Fuse:Fuse_1206_3216Metric", "mpn": "BSMD1206-150-16V", "text": "above"},
         {"ref": "D1", "lib": "Device:D_TVS", "value": "SMAJ5.0A", "at": [14, -8], "rot": 90, "fp": "Diode_SMD:D_SMA", "mpn": "SMAJ5.0A", "text": "right"},
         {"ref": "C1", "lib": "Device:C_Small", "value": "10uF 16V", "at": [28, -8], "fp": "Capacitor_SMD:C_1206_3216Metric", "mpn": "GRM31CR61C106KA88L", "text": "right"},
         {"ref": "C2", "lib": "Device:C_Small", "value": "100nF 16V", "at": [42, -8], "fp": "Capacitor_SMD:C_0603_1608Metric", "mpn": "CC0603KRX7R7BB104", "text": "right"}
@@ -42,11 +42,11 @@
       ],
       "labels": [
         {"at": [-16, -18], "net": "VBUS_RAW", "dir": "top"},
-        {"at": [-6, -8], "net": "USB_CC1", "dir": "top"},
+        {"at": [-10, -8], "net": "USB_CC1", "dir": "top"},
         {"at": [-18, -6], "net": "USB_CC2", "dir": "bottom"}
       ],
       "nc": ["J1.A6", "J1.B6", "J1.A7", "J1.B7", "J1.A8", "J1.B8"],
-      "flags": [[6, -18], [-24, 20]]
+      "flags": [[10, -18], [-24, 20]]
     },
     {
       "title": "Regulador 3V3 / 1A",
@@ -92,6 +92,7 @@
         ["C6.2", "C7.2"],
         ["R3.2", [-50, -19], "C8.1"],
         [[-50, -19], [-44, -19]],
+        ["R4.2", [-50, 4], [-44, 4]],
         ["J2.1", [42, -18]],
         ["J2.2", [40, -16], [40, -26], [56, -26], [56, -4]]
       ],
@@ -107,7 +108,7 @@
       ],
       "labels": [
         {"at": [-44, -19], "net": "ESP_EN", "dir": "right"},
-        {"pin": "R4.2", "net": "ESP_BOOT"},
+        {"at": [-44, 4], "net": "ESP_BOOT", "dir": "right"},
         {"pin": "U2.3", "net": "ESP_EN"},
         {"pin": "U2.27", "net": "ESP_BOOT"},
         {"pin": "U2.37", "net": "UART_TX"},
