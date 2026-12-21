@@ -1,0 +1,17 @@
+Nivel,Funcion,Fabricante,MPN,SKU_DigiKey_o_referencia,Cantidad,Stock_consultado_2026-12-20,Precio_baja_cantidad,Estado,Fuente
+Sistema,Bateria,Gens ace,GEA332S30X6GT,No DigiKey,1,"2 unidades distribuidor BE; España 24,89 EUR",24.89 EUR,"seleccionada; reconfirmar antes de comprar",https://gensace.de/products/gea332s30x6gt
+Sistema,Motor,Hobbywing,30419010,No DigiKey,1,1,36.95 EUR,"seleccionado; no comprado",https://www.hobbywing.com/en/products/seaking-2040285036603674-sl-v2
+Sistema,ESC,Hobbywing,30302061,No DigiKey,1,"anunciado en stock",29.95 EUR,"seleccionado; no comprado",https://www.tecnimodel.com/en/brushless-controllers/22194-hobbywing-seaking-30a-v4-brushless-controller.html
+Sistema,Servo,Hitec,HS-5086WP,No DigiKey,1,no reconfirmado,,"seleccionado; verificar stock",https://www.hiteccs.com/actuators/product-details/HS-5086WP
+Sistema,Gamepad USB HID,Por definir,Por definir,Por definir,1,no verificado,,"bloqueado por descriptor HID y ensayo físico",-
+PCB ambas,Modulo radio MCU,Espressif,ESP32-S3-WROOM-1-N8,5407-ESP32-S3-WROOM-1-N8CT-ND,2,3186,5.66 USD,"API DigiKey verificada",https://www.digikey.es/en/products/detail/espressif-systems/ESP32-S3-WROOM-1-N8/15200089
+PCB ambas,Convertidor 3V3,Traco Power,TSR 1-2433,1951-2742-ND,2,9696,6.28 USD,"API DigiKey verificada; 3.3V 1A",https://www.digikey.com/en/products/detail/traco-power/TSR-1-2433/9383710
+PCB barco,PTC entrada auxiliar,Bel Fuse,0ZCJ0010FF2E,5923-0ZCJ0010FF2ECT-ND,1,938296,0.21 USD,"API DigiKey verificada; hold 100mA",https://www.digikey.com/en/products/detail/bel-fuse-inc/0ZCJ0010FF2E/4156267
+PCB barco,PTC servo,Bourns,MF-MSMF200/16X-2,118-MF-MSMF200/16X-2CT-ND,1,3055,0.85 USD,"API DigiKey verificada; hold 2A",https://www.digikey.com/en/products/detail/bourns-inc/MF-MSMF200-16X-2/662844
+PCB barco,TVS 12V,Littelfuse,SMAJ12A,SMAJ12ALFCT-ND,1,66572,0.47 USD,"API DigiKey verificada",https://www.digikey.com/en/products/detail/littelfuse-inc/SMAJ12A/762202
+PCB barco,Diodo inversion,onsemi,SS14,SS14CT-ND,1,128464,0.44 USD,"API DigiKey verificada",https://www.digikey.com/en/products/detail/onsemi/SS14/458603
+PCB barco,ESD señal,Nexperia,PESD5V0S1UL-315,1727-4189-1-ND,2,59601,0.28 USD,"API DigiKey verificada",https://www.digikey.com/en/products/detail/nexperia-usa-inc/PESD5V0S1UL-315/2530697
+PCB barco,Conector potencia auxiliar,JST,B2B-XH-A,455-B2B-XH-A-ND,1,154518,0.10 USD,"API DigiKey verificada; confirmar corriente/contacto",https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2B-XH-A-LF-SN/1651046
+PCB barco,Cabecera depuracion,Harwin,M20-9990346,952-2264-ND,1,64773,0.13 USD,"API DigiKey verificada",https://www.digikey.com/en/products/detail/harwin-inc/M20-9990346/3728222
+PCB barco,Pasivos R/C,Varios,Por cerrar,Por cerrar,17,no verificado,,"BOM no liberada: asignar MPN/SKU/huella/stock",-
+PCB base,USB-A host y proteccion VBUS,Varios,Por cerrar,Por cerrar,1,no verificado,,"arquitectura definida; seleccion DigiKey pendiente",-
