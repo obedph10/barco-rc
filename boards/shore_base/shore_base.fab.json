@@ -1,0 +1,18 @@
+{
+  "kind": "pcb",
+  "name": "Shore Base USB-Host Controller",
+  "source": "shore_base.kicad_pcb",
+  "qty": 5,
+  "options": {
+    "layers": 2,
+    "thickness_mm": 1.6,
+    "color": "green",
+    "finish": "hasl_lead_free",
+    "copper_oz": 1
+  },
+  "features": {
+    "width_mm": 68,
+    "height_mm": 45,
+    "min_drill_mm": 0.2
+  }
+}
