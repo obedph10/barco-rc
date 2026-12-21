@@ -5295,7 +5295,7 @@
 	(symbol
 		(lib_name "Device:D_Zener")
 		(lib_id "Device:D_Zener")
-		(at 121.92 45.72 270)
+		(at 127 45.72 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5305,7 +5305,7 @@
 		(dnp no)
 		(uuid "27f19374-0c03-4d81-9b45-5aaa9b0d4242")
 		(property "Reference" "D2"
-			(at 121.92 43.18 0)
+			(at 127 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5315,7 +5315,7 @@
 			)
 		)
 		(property "Value" "SMAJ12A"
-			(at 121.92 48.26 0)
+			(at 127 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5325,13 +5325,13 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 121.92 45.72 0)
+			(at 127 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
 		)
 		(property "Datasheet" ""
-			(at 121.92 45.72 0)
+			(at 127 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5342,7 +5342,7 @@
 			)
 		)
 		(property "Description" "Zener diode"
-			(at 121.92 45.72 0)
+			(at 127 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5353,7 +5353,7 @@
 			)
 		)
 		(property "MPN" "SMAJ12A"
-			(at 121.92 45.72 0)
+			(at 127 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -6407,7 +6407,7 @@
 	(symbol
 		(lib_name "Device:C_Polarized_Small")
 		(lib_id "Device:C_Polarized_Small")
-		(at 264.16 165.1 0)
+		(at 269.24 165.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6417,7 +6417,7 @@
 		(dnp no)
 		(uuid "55eb17ca-286b-4160-a263-9535f174afc3")
 		(property "Reference" "C9"
-			(at 264.414 163.322 0)
+			(at 269.494 163.322 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6428,7 +6428,7 @@
 			)
 		)
 		(property "Value" "470uF 10V"
-			(at 264.414 167.132 0)
+			(at 269.494 167.132 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6439,13 +6439,13 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:CP_Elec_8x6.2"
-			(at 264.16 165.1 0)
+			(at 269.24 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
 		)
 		(property "Datasheet" ""
-			(at 264.16 165.1 0)
+			(at 269.24 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6456,7 +6456,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor, small symbol"
-			(at 264.16 165.1 0)
+			(at 269.24 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6467,7 +6467,7 @@
 			)
 		)
 		(property "MPN" "EEE-FK1A471P"
-			(at 264.16 165.1 0)
+			(at 269.24 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -7338,7 +7338,7 @@
 	(symbol
 		(lib_name "Device:D_Zener")
 		(lib_id "Device:D_Zener")
-		(at 320.04 165.1 270)
+		(at 325.12 165.1 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7348,7 +7348,7 @@
 		(dnp no)
 		(uuid "7f4f3786-7e92-4600-be93-9ef6c844131b")
 		(property "Reference" "D3"
-			(at 320.04 162.56 0)
+			(at 325.12 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7358,7 +7358,7 @@
 			)
 		)
 		(property "Value" "PESD5V0S1UL"
-			(at 320.04 167.64 0)
+			(at 325.12 167.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7368,13 +7368,13 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-882"
-			(at 320.04 165.1 0)
+			(at 325.12 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
 		)
 		(property "Datasheet" ""
-			(at 320.04 165.1 0)
+			(at 325.12 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7385,7 +7385,7 @@
 			)
 		)
 		(property "Description" "Zener diode"
-			(at 320.04 165.1 0)
+			(at 325.12 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7396,7 +7396,7 @@
 			)
 		)
 		(property "MPN" "PESD5V0S1UL,315"
-			(at 320.04 165.1 0)
+			(at 325.12 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -8531,7 +8531,7 @@
 	(symbol
 		(lib_name "Device:D_Zener")
 		(lib_id "Device:D_Zener")
-		(at 320.04 208.28 270)
+		(at 325.12 208.28 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8541,7 +8541,7 @@
 		(dnp no)
 		(uuid "d8eebae1-e546-46c2-82da-c6fe90cdbcec")
 		(property "Reference" "D4"
-			(at 320.04 205.74 0)
+			(at 325.12 205.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8551,7 +8551,7 @@
 			)
 		)
 		(property "Value" "PESD5V0S1UL"
-			(at 320.04 210.82 0)
+			(at 325.12 210.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8561,13 +8561,13 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-882"
-			(at 320.04 208.28 0)
+			(at 325.12 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
 		)
 		(property "Datasheet" ""
-			(at 320.04 208.28 0)
+			(at 325.12 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8578,7 +8578,7 @@
 			)
 		)
 		(property "Description" "Zener diode"
-			(at 320.04 208.28 0)
+			(at 325.12 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8589,7 +8589,7 @@
 			)
 		)
 		(property "MPN" "PESD5V0S1UL,315"
-			(at 320.04 208.28 0)
+			(at 325.12 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -9649,7 +9649,7 @@
 	(symbol
 		(lib_name "Device:C_Polarized_Small")
 		(lib_id "Device:C_Polarized_Small")
-		(at 109.22 109.22 0)
+		(at 114.3 109.22 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9659,7 +9659,7 @@
 		(dnp no)
 		(uuid "fe9d682d-8ef0-471b-a64a-89ff85c1a08c")
 		(property "Reference" "C4"
-			(at 109.474 107.442 0)
+			(at 114.554 107.442 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9670,7 +9670,7 @@
 			)
 		)
 		(property "Value" "470uF 10V"
-			(at 109.474 111.252 0)
+			(at 114.554 111.252 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9681,13 +9681,13 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:CP_Elec_8x6.2"
-			(at 109.22 109.22 0)
+			(at 114.3 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
 		)
 		(property "Datasheet" ""
-			(at 109.22 109.22 0)
+			(at 114.3 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9698,7 +9698,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor, small symbol"
-			(at 109.22 109.22 0)
+			(at 114.3 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9709,7 +9709,7 @@
 			)
 		)
 		(property "MPN" "EEE-FK1A471P"
-			(at 109.22 109.22 0)
+			(at 114.3 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
