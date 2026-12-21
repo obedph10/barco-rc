@@ -12540,17 +12540,38 @@
 		(uuid "e1bc140f-44db-4aca-81e2-92950fa9136c")
 	)
 	(zone
+		(net "GND")
+		(layer "B.Cu")
+		(uuid "1b66d6d3-d0c4-4e73-8cff-a4adfea06d73")
+		(name "GND_PLANE_B")
+		(hatch edge 0)
+		(connect_pads
+			(clearance 0.25)
+		)
+		(min_thickness 0.25)
+		(fill
+			(thermal_gap 0)
+			(thermal_bridge_width 0)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 100.35 100.35) (xy 134 100.35) (xy 134 107) (xy 167.65 107) (xy 167.65 144.65) (xy 100.35 144.65)
+			)
+		)
+	)
+	(zone
 		(layer "B.Cu")
 		(uuid "9aaca16c-0e32-4614-ae0c-0bfa790ab8f2")
 		(name "GND_PLANE_B")
 		(hatch edge 0)
 		(connect_pads
-			(clearance 0)
+			(clearance 0.25)
 		)
-		(min_thickness 0)
+		(min_thickness 0.25)
 		(fill yes
-			(thermal_gap 0)
-			(thermal_bridge_width 0)
+			(thermal_gap 0.25)
+			(thermal_bridge_width 0.25)
 			(island_removal_mode 0)
 		)
 		(polygon
