@@ -489,7 +489,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100RL"
+		(property "MPN" "0603WAF1000T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -664,7 +664,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100RL"
+		(property "MPN" "0603WAF1000T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1574,7 +1574,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF 6.3V"
+		(property "Value" "10uF 50V"
 			(at -65.035 -94.575 0)
 			(layer "F.Fab")
 			(uuid "b6e9bbd9-6bf6-4c07-aa4e-ac09fdb64d2a")
@@ -1619,7 +1619,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM31CR60J106ME19L"
+		(property "MPN" "CL31A106KBHNNNE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1794,7 +1794,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1969,7 +1969,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB103"
+		(property "MPN" "0603B103K500NT"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2015,8 +2015,8 @@
 			(uuid "b40faef4-708d-4131-8f8f-e33c1e3c45f1")
 		)
 		(fp_rect
-			(start -1.48 -0.73)
-			(end 1.48 0.73)
+			(start 1.48 -0.73)
+			(end -1.48 0.73)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -2026,8 +2026,8 @@
 			(uuid "052dd47f-ceb5-4da1-888c-c9d0d6c2d84f")
 		)
 		(fp_rect
-			(start -0.8 -0.4)
-			(end 0.8 0.4)
+			(start 0.8 -0.4)
+			(end -0.8 0.4)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -2144,7 +2144,7 @@
 				)
 			)
 		)
-		(property "MPN" "M20-9990346"
+		(property "MPN" "PZ254V-11-03P"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2291,7 +2291,7 @@
 			(uuid "3bc616f1-6465-415a-b6ce-014c66ba3bbc")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 2.54 90)
+			(at 0 2.54 0)
 			(layer "F.Fab")
 			(uuid "546a6667-2065-40f7-ae87-79fe04201fd1")
 			(effects
@@ -2413,7 +2413,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "0603WAF1003T5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2459,8 +2459,8 @@
 			(uuid "dafba2bc-98ca-445b-917e-ac43da5b0c48")
 		)
 		(fp_rect
-			(start -1.48 -0.73)
-			(end 1.48 0.73)
+			(start 1.48 -0.73)
+			(end -1.48 0.73)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -2470,8 +2470,8 @@
 			(uuid "155626ab-af5c-4b7e-8581-4bf49898cb35")
 		)
 		(fp_rect
-			(start -0.8 -0.4125)
-			(end 0.8 0.4125)
+			(start 0.8 -0.4125)
+			(end -0.8 0.4125)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -2543,7 +2543,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF 16V"
+		(property "Value" "10uF 50V"
 			(at -65.035 -86.275 0)
 			(layer "F.Fab")
 			(uuid "dc4c6ab3-e26f-4313-9a19-207cebdca277")
@@ -2588,7 +2588,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM31CR61C106KA88L"
+		(property "MPN" "CL31A106KBHNNNE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2893,7 +2893,7 @@
 				)
 			)
 		)
-		(property "Value" "470uF 6.3V"
+		(property "Value" "470uF 10V"
 			(at -66.39 -107.875 0)
 			(layer "F.Fab")
 			(uuid "4344f3e8-209b-4915-8091-b140b82ef41a")
@@ -2938,7 +2938,7 @@
 				)
 			)
 		)
-		(property "MPN" "EEE-FK0J471P"
+		(property "MPN" "EEE-FK1A471P"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3357,7 +3357,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF 16V"
+		(property "Value" "10uF 50V"
 			(at -59.535 -82.925 0)
 			(layer "F.Fab")
 			(uuid "fcf6db6a-85c9-4bd6-b685-e286cf151e3f")
@@ -3402,7 +3402,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM31CR61C106KA88L"
+		(property "MPN" "CL31A106KBHNNNE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3532,7 +3532,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF 16V"
+		(property "Value" "100nF 50V"
 			(at -99.945 -65.315 0)
 			(layer "F.Fab")
 			(uuid "7415a6f4-1811-49f0-af9e-12f2f6518f31")
@@ -3577,7 +3577,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R7BB104"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3707,7 +3707,7 @@
 				)
 			)
 		)
-		(property "Value" "2A hold"
+		(property "Value" "2A hold 30V"
 			(at 83.125 -66.325 90)
 			(layer "F.Fab")
 			(uuid "5382dffb-04e5-488e-85fa-6f10f3e4af5e")
@@ -3752,7 +3752,7 @@
 				)
 			)
 		)
-		(property "MPN" "MF-MSMF200/16X-2"
+		(property "MPN" "BSMD1812-200-30V"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3798,8 +3798,8 @@
 			(uuid "bc91997f-d506-4194-957d-d74ea60799f6")
 		)
 		(fp_rect
-			(start -2.95 -1.95)
-			(end 2.95 1.95)
+			(start 2.95 -1.95)
+			(end -2.95 1.95)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -3809,8 +3809,8 @@
 			(uuid "aacb0fe1-d286-4db7-b3a0-5bac7af35cd2")
 		)
 		(fp_rect
-			(start -2.25 -1.6)
-			(end 2.25 1.6)
+			(start 2.25 -1.6)
+			(end -2.25 1.6)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -4661,7 +4661,7 @@
 				)
 			)
 		)
-		(property "Value" "1uF 10V"
+		(property "Value" "1uF 50V"
 			(at -91.945 -62.805 0)
 			(layer "F.Fab")
 			(uuid "c62b58c2-d8fb-4bf9-b6f2-fd9a630ee5ab")
@@ -4706,7 +4706,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM188R61A105KA61D"
+		(property "MPN" "CL10A105KB8NNNC"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4881,7 +4881,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5056,7 +5056,7 @@
 				)
 			)
 		)
-		(property "MPN" "M20-9990646"
+		(property "MPN" "PZ254V-11-06P"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5142,8 +5142,8 @@
 			(uuid "597d284f-70b6-41c2-9400-42c8e3b326af")
 		)
 		(fp_rect
-			(start -1.77 -1.77)
-			(end 1.77 14.47)
+			(start 1.77 -1.77)
+			(end -1.77 14.47)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -5203,7 +5203,7 @@
 			(uuid "a4e79d69-9fa1-418e-b9a3-759f895bcddd")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 6.35 180)
+			(at 0 6.35 90)
 			(layer "F.Fab")
 			(uuid "8baf7b4d-9a75-4e9d-b434-52517834af1b")
 			(effects
@@ -5358,7 +5358,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0747KL"
+		(property "MPN" "0603WAF4702T5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5404,8 +5404,8 @@
 			(uuid "0587e26f-3892-4acf-b9b0-70b6bd2106c5")
 		)
 		(fp_rect
-			(start -1.48 -0.73)
-			(end 1.48 0.73)
+			(start 1.48 -0.73)
+			(end -1.48 0.73)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -5415,8 +5415,8 @@
 			(uuid "fc956cc3-1a97-4a4d-9e21-ecca4f26eae1")
 		)
 		(fp_rect
-			(start -0.8 -0.4125)
-			(end 0.8 0.4125)
+			(start 0.8 -0.4125)
+			(end -0.8 0.4125)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -5533,7 +5533,7 @@
 				)
 			)
 		)
-		(property "MPN" "B2B-XH-A"
+		(property "MPN" "B2B-XH-A(LF)(SN)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7092,7 +7092,7 @@
 				)
 			)
 		)
-		(property "MPN" "M20-9990346"
+		(property "MPN" "PZ254V-11-03P"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7239,7 +7239,7 @@
 			(uuid "5e7e1420-1251-40e1-a13b-b1cb17206d06")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 2.54 90)
+			(at 0 2.54 0)
 			(layer "F.Fab")
 			(uuid "c13b959e-024c-4766-a7cd-d3a84a835cff")
 			(effects
