@@ -14,38 +14,39 @@
       "color": "orange",
       "parts": [
         {"ref": "J1", "lib": "Connector:USB_C_Receptacle_USB2.0_16P", "value": "USB_C_PWR_5V", "at": [-34, 0], "fp": "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12", "mpn": "TYPE-C-31-M-12", "text": "above"},
-        {"ref": "R1", "lib": "Device:R_Small_US", "value": "5.1k", "at": [-14, 0], "fp": "Resistor_SMD:R_0603_1608Metric", "mpn": "0603WAF5101T5E", "text": "left"},
-        {"ref": "R2", "lib": "Device:R_Small_US", "value": "5.1k", "at": [-4, 0], "fp": "Resistor_SMD:R_0603_1608Metric", "mpn": "0603WAF5101T5E", "text": "right"},
-        {"ref": "F1", "lib": "Device:Polyfuse", "value": "1.5A 16V", "at": [-8, -12], "rot": 90, "fp": "Fuse:Fuse_1206_3216Metric", "mpn": "BSMD1206-150-16V", "text": "above"},
-        {"ref": "D1", "lib": "Device:D_TVS", "value": "SMAJ5.0A", "at": [12, -2], "rot": 90, "fp": "Diode_SMD:D_SMA", "mpn": "SMAJ5.0A", "text": "right"},
-        {"ref": "C1", "lib": "Device:C_Small", "value": "10uF 16V", "at": [26, -2], "fp": "Capacitor_SMD:C_1206_3216Metric", "mpn": "GRM31CR61C106KA88L", "text": "right"},
-        {"ref": "C2", "lib": "Device:C_Small", "value": "100nF 16V", "at": [38, -2], "fp": "Capacitor_SMD:C_0603_1608Metric", "mpn": "CC0603KRX7R7BB104", "text": "right"}
+        {"ref": "R1", "lib": "Device:R_Small_US", "value": "5.1k", "at": [-2, 4], "fp": "Resistor_SMD:R_0603_1608Metric", "mpn": "0603WAF5101T5E", "text": "right"},
+        {"ref": "R2", "lib": "Device:R_Small_US", "value": "5.1k", "at": [-14, 4], "fp": "Resistor_SMD:R_0603_1608Metric", "mpn": "0603WAF5101T5E", "text": "left"},
+        {"ref": "F1", "lib": "Device:Polyfuse", "value": "1.5A 16V", "at": [-6, -18], "rot": 90, "fp": "Fuse:Fuse_1206_3216Metric", "mpn": "BSMD1206-150-16V", "text": "above"},
+        {"ref": "D1", "lib": "Device:D_TVS", "value": "SMAJ5.0A", "at": [14, -8], "rot": 90, "fp": "Diode_SMD:D_SMA", "mpn": "SMAJ5.0A", "text": "right"},
+        {"ref": "C1", "lib": "Device:C_Small", "value": "10uF 16V", "at": [28, -8], "fp": "Capacitor_SMD:C_1206_3216Metric", "mpn": "GRM31CR61C106KA88L", "text": "right"},
+        {"ref": "C2", "lib": "Device:C_Small", "value": "100nF 16V", "at": [42, -8], "fp": "Capacitor_SMD:C_0603_1608Metric", "mpn": "CC0603KRX7R7BB104", "text": "right"}
       ],
       "wires": [
-        ["J1.A4", "F1.1"],
-        ["F1.2", [12, -12], "D1.2"],
-        [[12, -12], [26, -12], "C1.1"],
-        [[26, -12], [38, -12], "C2.1"],
-        ["J1.A5", [-14, -8], "R1.1"],
-        ["J1.B5", [-4, -6], "R2.1"],
+        ["J1.A4", [-22, -18], "F1.1"],
+        ["F1.2", [14, -18], "D1.2"],
+        [[14, -18], [28, -18], "C1.1"],
+        [[28, -18], [42, -18], "C2.1"],
+        ["J1.A5", [-2, -8], "R1.1"],
+        ["J1.B5", [-14, -6], "R2.1"],
         ["J1.SH", [-40, 20], [-34, 20], "J1.A1"],
-        ["R1.2", [-14, 6], [-4, 6], "R2.2"],
-        ["D1.1", [12, 6], [26, 6], "C1.2"],
-        [[26, 6], [38, 6], "C2.2"]
+        [[-34, 20], [-24, 20]],
+        ["R2.2", [-14, 10], [-2, 10], "R1.2"],
+        ["D1.1", [14, 2], [28, 2], "C1.2"],
+        [[28, 2], [42, 2], "C2.2"]
       ],
       "power": [
-        {"at": [20, -12], "net": "+5V"},
+        {"at": [22, -18], "net": "+5V"},
         {"at": [-34, 20], "net": "GND"},
-        {"at": [-10, 6], "net": "GND"},
-        {"at": [26, 6], "net": "GND"}
+        {"at": [-8, 10], "net": "GND"},
+        {"at": [28, 2], "net": "GND"}
       ],
       "labels": [
-        {"at": [-16, -12], "net": "VBUS_RAW", "dir": "top"},
-        {"at": [-14, -8], "net": "USB_CC1", "dir": "top"},
-        {"at": [-4, -6], "net": "USB_CC2", "dir": "top"}
+        {"at": [-16, -18], "net": "VBUS_RAW", "dir": "top"},
+        {"at": [-6, -8], "net": "USB_CC1", "dir": "top"},
+        {"at": [-18, -6], "net": "USB_CC2", "dir": "bottom"}
       ],
       "nc": ["J1.A6", "J1.B6", "J1.A7", "J1.B7", "J1.A8", "J1.B8"],
-      "flags": [[4, -12], [-34, 20]]
+      "flags": [[6, -18], [-24, 20]]
     },
     {
       "title": "Regulador 3V3 / 1A",
@@ -77,35 +78,38 @@
       "title": "ESP32-S3 y programacion",
       "color": "blue",
       "parts": [
-        {"ref": "U2", "lib": "RF_Module:ESP32-S3-WROOM-1", "value": "ESP32-S3-WROOM-1-N8", "at": [0, 0], "fp": "RF_Module:ESP32-S3-WROOM-1", "mpn": "ESP32-S3-WROOM-1-N8", "text": "below"},
-        {"ref": "C6", "lib": "Device:C_Small", "value": "10uF 16V", "at": [-26, -24], "fp": "Capacitor_SMD:C_1206_3216Metric", "mpn": "GRM31CR61C106KA88L", "text": "left"},
-        {"ref": "C7", "lib": "Device:C_Small", "value": "100nF 16V", "at": [-14, -24], "fp": "Capacitor_SMD:C_0603_1608Metric", "mpn": "CC0603KRX7R7BB104", "text": "right"},
-        {"ref": "R3", "lib": "Device:R_Small_US", "value": "10k", "at": [-40, -18], "fp": "Resistor_SMD:R_0603_1608Metric", "mpn": "RC0603FR-0710KL", "text": "left"},
-        {"ref": "C8", "lib": "Device:C_Small", "value": "1uF 10V", "at": [-30, -12], "fp": "Capacitor_SMD:C_0603_1608Metric", "mpn": "GRM188R61A105KA61D", "text": "right"},
-        {"ref": "R4", "lib": "Device:R_Small_US", "value": "10k", "at": [-40, -6], "fp": "Resistor_SMD:R_0603_1608Metric", "mpn": "RC0603FR-0710KL", "text": "left"},
-        {"ref": "J2", "lib": "Connector_Generic:Conn_01x06", "value": "DEBUG_UART_BOOT", "at": [42, -14], "fp": "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical", "mpn": "M20-9990646", "text": "right"}
+        {"ref": "U2", "lib": "RF_Module:ESP32-S3-WROOM-1", "value": "ESP32-S3-WROOM-1-N8", "at": [0, 0], "fp": "RF_Module:ESP32-S3-WROOM-1", "mpn": "ESP32-S3-WROOM-1-N8"},
+        {"ref": "C6", "lib": "Device:C_Small", "value": "10uF 16V", "at": [-26, -30], "fp": "Capacitor_SMD:C_1206_3216Metric", "mpn": "GRM31CR61C106KA88L", "text": "left"},
+        {"ref": "C7", "lib": "Device:C_Small", "value": "100nF 16V", "at": [-14, -30], "fp": "Capacitor_SMD:C_0603_1608Metric", "mpn": "CC0603KRX7R7BB104", "text": "right"},
+        {"ref": "R3", "lib": "Device:R_Small_US", "value": "10k", "at": [-50, -24], "fp": "Resistor_SMD:R_0603_1608Metric", "mpn": "RC0603FR-0710KL", "text": "left"},
+        {"ref": "C8", "lib": "Device:C_Small", "value": "1uF 10V", "at": [-50, -14], "fp": "Capacitor_SMD:C_0603_1608Metric", "mpn": "GRM188R61A105KA61D", "text": "left"},
+        {"ref": "R4", "lib": "Device:R_Small_US", "value": "10k", "at": [-50, 2], "fp": "Resistor_SMD:R_0603_1608Metric", "mpn": "RC0603FR-0710KL", "text": "left"},
+        {"ref": "J2", "lib": "Connector_Generic:Conn_01x06", "value": "DEBUG_UART_BOOT", "at": [48, -14], "fp": "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical", "mpn": "M20-9990646", "text": "below"}
       ],
       "wires": [
         ["C6.1", "C7.1"],
-        ["C7.1", [0, -26], "U2.2"],
+        ["C7.1", [0, -32], "U2.2"],
         ["C6.2", "C7.2"],
-        ["R3.2", [-40, -16], [-30, -16], "C8.1"],
-        [[-30, -16], [-26, -16], [-26, -18], "U2.3"],
-        ["R4.2", [-40, -4], [-22, -4], [-22, -14], "U2.27"]
+        ["R3.2", [-50, -19], "C8.1"],
+        [[-50, -19], [-44, -19]],
+        ["J2.1", [42, -18]],
+        ["J2.2", [40, -16], [40, -26], [56, -26], [56, -4]]
       ],
       "power": [
-        {"at": [-20, -26], "net": "+3V3"},
-        {"at": [-20, -22], "net": "GND"},
+        {"at": [-20, -32], "net": "+3V3"},
+        {"at": [-20, -28], "net": "GND"},
         {"pin": "U2.1", "net": "GND"},
         {"pin": "R3.1", "net": "+3V3"},
         {"pin": "C8.2", "net": "GND"},
         {"pin": "R4.1", "net": "+3V3"},
-        {"pin": "J2.1", "net": "+3V3", "stub": 4},
-        {"pin": "J2.2", "net": "GND", "stub": 8}
+        {"at": [42, -18], "net": "+3V3"},
+        {"at": [56, -4], "net": "GND"}
       ],
       "labels": [
-        {"at": [-34, -16], "net": "ESP_EN", "dir": "top"},
-        {"at": [-32, -4], "net": "ESP_BOOT", "dir": "top"},
+        {"at": [-44, -19], "net": "ESP_EN", "dir": "right"},
+        {"pin": "R4.2", "net": "ESP_BOOT"},
+        {"pin": "U2.3", "net": "ESP_EN"},
+        {"pin": "U2.27", "net": "ESP_BOOT"},
         {"pin": "U2.37", "net": "UART_TX"},
         {"pin": "U2.36", "net": "UART_RX"},
         {"pin": "U2.13", "net": "USB_MCU_D-"},
@@ -133,51 +137,53 @@
       "color": "purple",
       "parts": [
         {"ref": "U3", "lib": "Power_Management:TPS2051CDBV", "value": "TPS2051CDBV", "at": [-24, -14], "fp": "Package_TO_SOT_SMD:SOT-23-5", "mpn": "TPS2051CDBVR", "text": "above"},
-        {"ref": "C9", "lib": "Device:C_Small", "value": "10uF 16V", "at": [-42, -10], "fp": "Capacitor_SMD:C_1206_3216Metric", "mpn": "GRM31CR61C106KA88L", "text": "left"},
-        {"ref": "R5", "lib": "Device:R_Small_US", "value": "10k", "at": [-36, -4], "fp": "Resistor_SMD:R_0603_1608Metric", "mpn": "RC0603FR-0710KL", "text": "left"},
-        {"ref": "R6", "lib": "Device:R_Small_US", "value": "10k", "at": [-10, -18], "fp": "Resistor_SMD:R_0603_1608Metric", "mpn": "RC0603FR-0710KL", "text": "right"},
-        {"ref": "C10", "lib": "Device:C_Small", "value": "100uF 16V", "at": [4, -10], "fp": "Capacitor_SMD:CP_Elec_6.3x5.4", "mpn": "RVT100UF16V67RV0016", "text": "right"},
-        {"ref": "C11", "lib": "Device:C_Small", "value": "100nF 16V", "at": [16, -10], "fp": "Capacitor_SMD:C_0603_1608Metric", "mpn": "CC0603KRX7R7BB104", "text": "right"},
-        {"ref": "R7", "lib": "Device:R_Small_US", "value": "22R", "at": [-12, 6], "rot": 90, "fp": "Resistor_SMD:R_0603_1608Metric", "mpn": "0603WAF220JT5E", "text": "above"},
-        {"ref": "R8", "lib": "Device:R_Small_US", "value": "22R", "at": [-12, 12], "rot": 90, "fp": "Resistor_SMD:R_0603_1608Metric", "mpn": "0603WAF220JT5E", "text": "below"},
-        {"ref": "D2", "lib": "Power_Protection:USBLC6-2SC6", "value": "USBLC6-2SC6", "at": [10, 6], "fp": "Package_TO_SOT_SMD:SOT-23-6", "mpn": "USBLC6-2SC6", "text": "above"},
-        {"ref": "J3", "lib": "Connector:USB_A", "value": "USB_A_HOST", "at": [34, 6], "mirror": "y", "fp": "Connector_USB:USB_A_TE_292303-7_Horizontal", "mpn": "AF 90 WJDG", "text": "above"}
+        {"ref": "C9", "lib": "Device:C_Small", "value": "10uF 16V", "at": [-56, -12], "fp": "Capacitor_SMD:C_1206_3216Metric", "mpn": "GRM31CR61C106KA88L", "text": "left"},
+        {"ref": "R5", "lib": "Device:R_Small_US", "value": "10k", "at": [-36, -4], "fp": "Resistor_SMD:R_0603_1608Metric", "mpn": "RC0603FR-0710KL", "text": "right"},
+        {"ref": "R6", "lib": "Device:R_Small_US", "value": "10k", "at": [-8, -6], "fp": "Resistor_SMD:R_0603_1608Metric", "mpn": "RC0603FR-0710KL", "text": "left"},
+        {"ref": "C10", "lib": "Device:C_Small", "value": "100uF 16V", "at": [8, -12], "fp": "Capacitor_SMD:CP_Elec_6.3x5.4", "mpn": "RVT100UF16V67RV0016", "text": "right"},
+        {"ref": "C11", "lib": "Device:C_Small", "value": "100nF 16V", "at": [22, -12], "fp": "Capacitor_SMD:C_0603_1608Metric", "mpn": "CC0603KRX7R7BB104", "text": "right"},
+        {"ref": "R7", "lib": "Device:R_Small_US", "value": "22R", "at": [-14, 10], "rot": 90, "fp": "Resistor_SMD:R_0603_1608Metric", "mpn": "0603WAF220JT5E", "text": "above"},
+        {"ref": "R8", "lib": "Device:R_Small_US", "value": "22R", "at": [-14, 18], "rot": 90, "fp": "Resistor_SMD:R_0603_1608Metric", "mpn": "0603WAF220JT5E", "text": "below"},
+        {"ref": "D2", "lib": "Power_Protection:USBLC6-2SC6", "value": "USBLC6-2SC6", "at": [10, 10], "fp": "Package_TO_SOT_SMD:SOT-23-6", "mpn": "USBLC6-2SC6"},
+        {"ref": "J3", "lib": "Connector:USB_A", "value": "USB_A_HOST", "at": [36, 10], "fp": "Connector_USB:USB_A_TE_292303-7_Horizontal", "mpn": "AF 90 WJDG", "text": "above"}
       ],
       "wires": [
-        ["C9.1", [-42, -16], "U3.5"],
+        ["C9.1", [-56, -16], "U3.5"],
         ["U3.4", [-36, -12], "R5.1"],
-        ["U3.3", [-10, -12], "R6.2"],
-        ["U3.1", [4, -16], "C10.1"],
-        [[4, -16], [16, -16], "C11.1"],
-        [[16, -16], [24, -16], [24, 2], "J3.1"],
-        ["D2.5", [10, -2], [24, -2]],
-        ["R7.2", "D2.1"],
-        ["R8.2", [2, 12], [2, 8], "D2.3"],
-        ["D2.6", "J3.3"],
-        ["D2.4", "J3.2"],
+        ["U3.3", [-14, -12], [-14, -4], "R6.2"],
+        ["U3.1", [8, -16], "C10.1"],
+        [[8, -16], [22, -16], "C11.1"],
         ["C10.2", "C11.2"],
-        ["J3.4", [34, 16], [36, 16], "J3.SH"]
+        ["R7.2", "D2.1"],
+        ["R8.2", [0, 18], [0, 12], "D2.3"],
+        ["D2.6", [18, 10]],
+        ["D2.4", [18, 12]],
+        ["J3.SH", [34, 20], [36, 20], "J3.4"]
       ],
       "power": [
-        {"at": [-42, -16], "net": "+5V"},
+        {"at": [-56, -16], "net": "+5V"},
         {"pin": "C9.2", "net": "GND"},
         {"pin": "R5.2", "net": "GND"},
         {"pin": "U3.2", "net": "GND"},
         {"pin": "R6.1", "net": "+3V3"},
-        {"at": [10, -8], "net": "GND"},
+        {"at": [14, -16], "net": "VBUS_HOST"},
+        {"at": [14, -10], "net": "GND"},
+        {"pin": "D2.5", "net": "VBUS_HOST"},
         {"pin": "D2.2", "net": "GND"},
-        {"at": [34, 16], "net": "GND"}
+        {"pin": "J3.1", "net": "VBUS_HOST", "stub": 4},
+        {"at": [36, 20], "net": "GND"}
       ],
       "labels": [
         {"at": [-36, -12], "net": "USB_VBUS_EN", "dir": "left"},
-        {"at": [-10, -12], "net": "USB_VBUS_FLT_N", "dir": "right"},
-        {"at": [10, -16], "net": "VBUS_HOST", "dir": "top"},
+        {"at": [-8, -4], "net": "USB_VBUS_FLT_N", "dir": "right"},
         {"pin": "R7.1", "net": "USB_MCU_D+"},
         {"pin": "R8.1", "net": "USB_MCU_D-"},
-        {"at": [0, 6], "net": "USB_D+", "dir": "top"},
-        {"at": [20, 6], "net": "USB_D+", "dir": "top"},
-        {"at": [-2, 12], "net": "USB_D-", "dir": "bottom"},
-        {"at": [20, 8], "net": "USB_D-", "dir": "bottom"}
+        {"at": [-4, 10], "net": "USB_D+", "dir": "top"},
+        {"at": [18, 10], "net": "USB_D+", "dir": "right"},
+        {"at": [-4, 18], "net": "USB_D-", "dir": "bottom"},
+        {"at": [18, 12], "net": "USB_D-", "dir": "right"},
+        {"pin": "J3.3", "net": "USB_D+"},
+        {"pin": "J3.2", "net": "USB_D-"}
       ],
       "nc": [],
       "flags": []
@@ -189,9 +195,9 @@
         {"ref": "R9", "lib": "Device:R_Small_US", "value": "10k", "at": [-28, -14], "fp": "Resistor_SMD:R_0603_1608Metric", "mpn": "RC0603FR-0710KL", "text": "left"},
         {"ref": "SW1", "lib": "Switch:SW_Push", "value": "ARM_BTN", "at": [-16, -8], "fp": "Button_Switch_SMD:SW_Push_1TS009xxxx-xxxx-xxxx_6x6x5mm", "mpn": "KH-6X6X5H-STM", "text": "above"},
         {"ref": "C12", "lib": "Device:C_Small", "value": "100nF 16V", "at": [-28, -2], "fp": "Capacitor_SMD:C_0603_1608Metric", "mpn": "CC0603KRX7R7BB104", "text": "left"},
-        {"ref": "R10", "lib": "Device:R_Small_US", "value": "10k", "at": [-28, 12], "fp": "Resistor_SMD:R_0603_1608Metric", "mpn": "RC0603FR-0710KL", "text": "left"},
-        {"ref": "J4", "lib": "Connector_Generic:Conn_01x02", "value": "ESTOP_EXT", "at": [-12, 18], "fp": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical", "mpn": "M20-9990246", "text": "right"},
-        {"ref": "C13", "lib": "Device:C_Small", "value": "100nF 16V", "at": [-28, 24], "fp": "Capacitor_SMD:C_0603_1608Metric", "mpn": "CC0603KRX7R7BB104", "text": "left"},
+        {"ref": "R10", "lib": "Device:R_Small_US", "value": "10k", "at": [-28, 18], "fp": "Resistor_SMD:R_0603_1608Metric", "mpn": "RC0603FR-0710KL", "text": "left"},
+        {"ref": "J4", "lib": "Connector_Generic:Conn_01x02", "value": "ESTOP_EXT", "at": [-12, 24], "fp": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical", "mpn": "M20-9990246", "text": "right"},
+        {"ref": "C13", "lib": "Device:C_Small", "value": "100nF 16V", "at": [-28, 30], "fp": "Capacitor_SMD:C_0603_1608Metric", "mpn": "CC0603KRX7R7BB104", "text": "left"},
         {"ref": "R11", "lib": "Device:R_Small_US", "value": "1k", "at": [18, -12], "rot": 90, "fp": "Resistor_SMD:R_0603_1608Metric", "mpn": "0603WAF1001T5E", "text": "above"},
         {"ref": "D3", "lib": "Device:LED_Small", "value": "PWR_GRN", "at": [30, -12], "rot": 180, "fp": "LED_SMD:LED_0603_1608Metric", "mpn": "XL-1608UGC-04", "text": "above"},
         {"ref": "R12", "lib": "Device:R_Small_US", "value": "1k", "at": [18, 2], "rot": 90, "fp": "Resistor_SMD:R_0603_1608Metric", "mpn": "0603WAF1001T5E", "text": "above"},
@@ -203,8 +209,8 @@
         ["R9.2", [-28, -8], "C12.1"],
         [[-28, -8], "SW1.1"],
         ["SW1.2", [-10, -8], [-10, 2]],
-        ["R10.2", [-28, 18], "C13.1"],
-        [[-28, 18], "J4.1"],
+        ["R10.2", [-28, 24], "C13.1"],
+        [[-28, 24], "J4.1"],
         ["R11.2", "D3.2"],
         ["R12.2", "D4.2"],
         ["R13.2", "D5.2"],
@@ -223,7 +229,7 @@
       ],
       "labels": [
         {"at": [-28, -8], "net": "ARM_BTN_N", "dir": "left"},
-        {"at": [-28, 18], "net": "ESTOP_SW_N", "dir": "left"},
+        {"at": [-28, 24], "net": "ESTOP_SW_N", "dir": "left"},
         {"pin": "R12.1", "net": "LED_LINK_ARM"},
         {"pin": "R13.1", "net": "LED_FAULT"}
       ],
