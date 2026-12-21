@@ -4,7 +4,8 @@ Fecha de corte: 2026-12-20.
 
 ## Arquitectura aprobada
 
-- Barco recreativo monocasco de 400 mm para agua dulce tranquila, uso personal, primera fabricación en resina y adaptación posterior a CNC sin CAM en esta revisión.
+- Barco recreativo monocasco de 400 mm para agua dulce tranquila, uso personal, primera fabricación en resina SLA (fabricación externa en el mismo fab que las PCB) y adaptación posterior a CNC sin CAM en esta revisión.
+- Fabricación PCB: 2 capas FR4 1,6 mm, 1 oz, HASL sin plomo, máscara verde, tarifa base del fab; reglas DRC del fab aplicadas en `boards/power_ctrl/power_ctrl.kicad_dru`.
 - Autonomía objetivo provisional: 30 min, 20 % de reserva y corriente media total objetivo <= 4 A. Son objetivos de diseño, no prestaciones medidas.
 - Batería: Gens ace Soaring `GEA332S30X6GT`, LiPo 2S1P, 7,4 V, 3300 mAh, 30C, XT60; envolvente de diseño 138 x 47 x 17 mm y masa de cálculo 182 g, incluyendo tolerancias indicadas.
 - Propulsión: motor Hobbywing SeaKing 2040 SL V2 4000 KV `30419010`, ESC SeaKing 30A V4 `30302061`, una hélice/eje sellado y timón con servo Hitec HS-5086WP.
@@ -25,7 +26,7 @@ Fecha de corte: 2026-12-20.
 - CAD paramétrico SolidCraft, STEP y mallas de resina del casco modular, tapa, bandeja, pasos de eje/timón, protección de hélice y envolventes internas.
 - La envolvente de batería se trasladó para separar motor y batería; PCB/receptor se apilan dentro de una caja secundaria y el ESC se reserva bajo la tapa. La interferencia batería-cable es intencionada; otras holguras requieren revisión final tras el rediseño ESP32.
 - Script reproducible de masas, hidrostática, energía, RF, propulsión preliminar, presión de tapa, precarga, pistas y cableado; salida JSON generada.
-- El esquema embarcado ya está capturado: auditoría KiCad ERC 0 errores/0 advertencias y netlist esperada coincidente (16 redes, 70 pines). Existe PCB de 60 × 40 mm colocada en bloques y parcialmente ruteada, con redes abiertas y avisos DRC pendientes. La placa de base todavía no está capturada; no fabricar.
+- El esquema embarcado ya está capturado: auditoría KiCad ERC 0 errores/0 advertencias y netlist esperada coincidente (16 redes, 70 pines). La PCB embarcada de 60 × 40 mm (`boards/power_ctrl/power_ctrl.kicad_pcb`) ya está recolocada, ruteada al 100 % con plano GND continuo en `B.Cu` (respetando keepout de antena) y reglas DRC del fab (`boards/power_ctrl/power_ctrl.kicad_dru`): **0 errores DRC, 0 redes abiertas y 0 fallos de paridad** (quedan solo 105 advertencias de ancho de serigrafía 0,12 mm de librerías estándar KiCad frente a 0,15 mm del fab). La placa de base todavía no está capturada; no fabricar todavía.
 - Existe una implementación C portátil del protocolo y failsafe con prueba unitaria básica. Faltan adaptadores ESP-IDF, USB-host HID real, ESP-NOW, PWM y telemetría.
 
 ## Resultados calculados, no ensayados
