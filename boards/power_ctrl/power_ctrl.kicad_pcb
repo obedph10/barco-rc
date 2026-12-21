@@ -2082,14 +2082,14 @@
 		(layer "F.Cu")
 		(uuid "5b998924-0915-44f8-a133-8a16e807aeb2")
 		(transform
-			(translate 103.5 132)
+			(translate 103.5 132.5)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Through hole straight pin header, 1x03, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x03 2.54mm single row")
 		(property "Reference" "J4"
-			(at -83.635 -90.335 0)
+			(at -83.635 -90.835 0)
 			(layer "F.SilkS")
 			(uuid "435e0cc2-3830-47e1-a6b0-3b3d806cfcc9")
 			(effects
@@ -2100,7 +2100,7 @@
 			)
 		)
 		(property "Value" "SERVO_RUDDER"
-			(at -83.635 -80.495 0)
+			(at -83.635 -80.995 0)
 			(layer "F.Fab")
 			(uuid "d2bbfe9a-5827-47ee-b0da-6ebf0f125dbf")
 			(effects
@@ -2111,7 +2111,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -83.635 -87.955 0)
+			(at -83.635 -88.455 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3d9653ee-5396-4375-b749-7d3f91631095")
@@ -2122,7 +2122,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at -83.635 -87.955 0)
+			(at -83.635 -88.455 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f8bb9f1e-cef1-4538-ac39-3f6511c2c78a")
@@ -7030,14 +7030,14 @@
 		(layer "F.Cu")
 		(uuid "ff3cd626-11c4-46c0-ba1d-073429ec0fcc")
 		(transform
-			(translate 103.5 123.5)
+			(translate 103.5 122.5)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Through hole straight pin header, 1x03, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x03 2.54mm single row")
 		(property "Reference" "J3"
-			(at -88.225 -81.835 0)
+			(at -88.225 -80.835 0)
 			(layer "F.SilkS")
 			(uuid "aba7a9a1-8698-45aa-baf2-7ce801fa37bf")
 			(effects
@@ -7048,7 +7048,7 @@
 			)
 		)
 		(property "Value" "ESC_BEC_PWM"
-			(at -88.225 -71.995 0)
+			(at -88.225 -70.995 0)
 			(layer "F.Fab")
 			(uuid "a3ee5ba2-f1df-41e2-87bf-21b10701a295")
 			(effects
@@ -7059,7 +7059,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -88.225 -79.455 0)
+			(at -88.225 -78.455 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "917d1041-e620-44b5-89d7-b416718de9f0")
@@ -7070,7 +7070,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at -88.225 -79.455 0)
+			(at -88.225 -78.455 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f464c539-c069-454d-ad24-8f8a6e5871ec")
