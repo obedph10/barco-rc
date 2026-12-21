@@ -1732,14 +1732,14 @@
 		(layer "F.Cu")
 		(uuid "50c54959-1a5b-4121-8961-6a06b4f41acb")
 		(transform
-			(translate 141 130)
+			(translate 134 134)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R2"
-			(at -86.435 -93.685 0)
+			(at -79.435 -97.685 0)
 			(layer "F.SilkS")
 			(uuid "df7397a2-b384-4529-b365-bd0cf3d199da")
 			(effects
@@ -1750,7 +1750,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at -86.435 -90.825 0)
+			(at -79.435 -94.825 0)
 			(layer "F.Fab")
 			(uuid "6cacb20f-31ea-4848-aa0c-3fdb55348a82")
 			(effects
@@ -1761,7 +1761,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -86.435 -92.255 0)
+			(at -79.435 -96.255 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "00af9657-9fc1-46a0-ba15-da0e7d360fb3")
@@ -1772,7 +1772,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at -86.435 -92.255 0)
+			(at -79.435 -96.255 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "381edc47-6e27-4249-ada9-05ec945268aa")
@@ -1907,14 +1907,14 @@
 		(layer "F.Cu")
 		(uuid "5615b068-e63a-478f-96ff-b368f552b09c")
 		(transform
-			(translate 141 117)
+			(translate 136 116)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C8"
-			(at -90.445 -73.155 0)
+			(at -85.445 -72.155 0)
 			(layer "F.SilkS")
 			(uuid "1bdabacc-57af-4234-a746-6d7f43200dd7")
 			(effects
@@ -1925,7 +1925,7 @@
 			)
 		)
 		(property "Value" "10nF 50V"
-			(at -90.445 -70.295 0)
+			(at -85.445 -69.295 0)
 			(layer "F.Fab")
 			(uuid "60f01460-2b1a-4f0a-867a-96f290a7d7eb")
 			(effects
@@ -1936,7 +1936,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -90.445 -71.725 0)
+			(at -85.445 -70.725 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3c434c03-ecb1-4e72-a02f-54db7f73a59c")
@@ -1947,7 +1947,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at -90.445 -71.725 0)
+			(at -85.445 -70.725 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2670dea1-e21d-4637-a308-94e66bdf40c2")
@@ -2351,14 +2351,14 @@
 		(layer "F.Cu")
 		(uuid "64a17a78-0ee4-4363-bd69-ddf94dc800f3")
 		(transform
-			(translate 137 114)
+			(translate 132 114)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R5"
-			(at -82.435 -70.155 0)
+			(at -77.435 -70.155 0)
 			(layer "F.SilkS")
 			(uuid "1420a169-1e2c-4538-a0b2-1f23a5a7be23")
 			(effects
@@ -2369,7 +2369,7 @@
 			)
 		)
 		(property "Value" "100k 1%"
-			(at -82.435 -67.295 0)
+			(at -77.435 -67.295 0)
 			(layer "F.Fab")
 			(uuid "356bf749-0e11-49e3-a971-3f068799140a")
 			(effects
@@ -2380,7 +2380,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -82.435 -68.725 0)
+			(at -77.435 -68.725 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7a29e187-beb7-4b27-92bf-aa489c871b62")
@@ -2391,7 +2391,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at -82.435 -68.725 0)
+			(at -77.435 -68.725 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2498d7a2-b90e-48ac-82d5-be14af9347dc")
@@ -3515,14 +3515,14 @@
 		(layer "F.Cu")
 		(uuid "ac81b982-e680-437d-a4e4-d2eed1769f1d")
 		(transform
-			(translate 156 109)
+			(translate 153 107)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C6"
-			(at -105.445 -70.175 0)
+			(at -102.445 -68.175 0)
 			(layer "F.SilkS")
 			(uuid "b3fd291e-7437-48cc-a7bc-1b75090f33c9")
 			(effects
@@ -3533,7 +3533,7 @@
 			)
 		)
 		(property "Value" "100nF 16V"
-			(at -105.445 -67.315 0)
+			(at -102.445 -65.315 0)
 			(layer "F.Fab")
 			(uuid "7415a6f4-1811-49f0-af9e-12f2f6518f31")
 			(effects
@@ -3544,7 +3544,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -105.445 -68.745 0)
+			(at -102.445 -66.745 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9176de4f-7199-4750-98ea-359d049a169a")
@@ -3555,7 +3555,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at -105.445 -68.745 0)
+			(at -102.445 -66.745 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "36d77451-43cd-4e6e-9c36-c442721b3134")
@@ -4644,14 +4644,14 @@
 		(layer "F.Cu")
 		(uuid "b97d6cdc-b04a-438d-8130-fd51a0a0282b")
 		(transform
-			(translate 153 113)
+			(translate 147 107)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C7"
-			(at -102.445 -71.665 0)
+			(at -96.445 -65.665 0)
 			(layer "F.SilkS")
 			(uuid "7e0ec484-918f-418c-8705-34269511479b")
 			(effects
@@ -4662,7 +4662,7 @@
 			)
 		)
 		(property "Value" "1uF 10V"
-			(at -102.445 -68.805 0)
+			(at -96.445 -62.805 0)
 			(layer "F.Fab")
 			(uuid "c62b58c2-d8fb-4bf9-b6f2-fd9a630ee5ab")
 			(effects
@@ -4673,7 +4673,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -102.445 -70.235 0)
+			(at -96.445 -64.235 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e1241d74-1908-49fc-8497-bd226f3de5b2")
@@ -4684,7 +4684,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at -102.445 -70.235 0)
+			(at -96.445 -64.235 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "df032d91-b321-4420-8b82-29c7f11a71c6")
@@ -4819,14 +4819,14 @@
 		(layer "F.Cu")
 		(uuid "c5db73c4-0d35-42e1-932d-e6d4d4bd7e61")
 		(transform
-			(translate 156 112)
+			(translate 150 107)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R1"
-			(at -105.445 -65.645 0)
+			(at -99.445 -60.645 0)
 			(layer "F.SilkS")
 			(uuid "54e82c73-9b4e-41b9-a37c-179016f33c43")
 			(effects
@@ -4837,7 +4837,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at -105.445 -62.785 0)
+			(at -99.445 -57.785 0)
 			(layer "F.Fab")
 			(uuid "754074e7-1d61-44d6-b5c9-7690972775bf")
 			(effects
@@ -4848,7 +4848,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -105.445 -64.215 0)
+			(at -99.445 -59.215 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d0ff0b32-ba4f-4e59-ac53-0d66ba8d6c5f")
@@ -4859,7 +4859,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at -105.445 -64.215 0)
+			(at -99.445 -59.215 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0b3519ae-eda2-4564-a82e-9ca2f14ca7f9")
@@ -4994,14 +4994,14 @@
 		(layer "F.Cu")
 		(uuid "c7da776d-5a76-4041-8a84-dab2ebbd4f03")
 		(transform
-			(translate 147 136)
+			(translate 145 136)
 			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Through hole straight pin header, 1x06, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x06 2.54mm single row")
 		(property "Reference" "J2"
-			(at 116.885 -96.155 90)
+			(at 116.885 -94.155 90)
 			(layer "F.SilkS")
 			(uuid "c788add1-32b0-493b-9037-515657b12945")
 			(effects
@@ -5012,7 +5012,7 @@
 			)
 		)
 		(property "Value" "DEBUG_UART_BOOT"
-			(at 99.425 -96.155 90)
+			(at 99.425 -94.155 90)
 			(layer "F.Fab")
 			(uuid "6c79dbad-8028-4a69-a99b-452078b210f3")
 			(effects
@@ -5023,7 +5023,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.505 -96.155 90)
+			(at 114.505 -94.155 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a5e6697c-0409-49f4-8655-d9a995c37335")
@@ -5034,7 +5034,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 114.505 -96.155 90)
+			(at 114.505 -94.155 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "39d2d5bb-6339-474e-a68a-055396a8793d")
@@ -5296,14 +5296,14 @@
 		(layer "F.Cu")
 		(uuid "e0c96c44-4dc9-428d-95fb-34faf4478987")
 		(transform
-			(translate 137 118)
+			(translate 132 118)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R6"
-			(at -82.435 -71.645 0)
+			(at -77.435 -71.645 0)
 			(layer "F.SilkS")
 			(uuid "22639bae-dc46-4708-9827-69ee12645149")
 			(effects
@@ -5314,7 +5314,7 @@
 			)
 		)
 		(property "Value" "47k 1%"
-			(at -82.435 -68.785 0)
+			(at -77.435 -68.785 0)
 			(layer "F.Fab")
 			(uuid "7a7e07db-6b4c-475c-b07b-3c768c74b8e4")
 			(effects
@@ -5325,7 +5325,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -82.435 -70.215 0)
+			(at -77.435 -70.215 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "581c92e3-7d43-4d3d-8bf2-7c8011046ff1")
@@ -5336,7 +5336,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at -82.435 -70.215 0)
+			(at -77.435 -70.215 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9d9a5306-a912-4700-be02-5ea34a149bbd")
@@ -6072,14 +6072,14 @@
 		(layer "F.Cu")
 		(uuid "fe77d39b-d5e7-4fab-9751-39ce46d41e7a")
 		(transform
-			(translate 152 120)
+			(translate 146.5 120)
 			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "2.4 GHz Wi-Fi and Bluetooth module  https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf")
 		(tags "2.4 GHz Wi-Fi and Bluetooth module")
 		(property "Reference" "U2"
-			(at -80.825 138.475 0)
+			(at -80.825 132.975 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "345b83cc-60e9-415d-a667-a5373cb19aea")
@@ -6091,7 +6091,7 @@
 			)
 		)
 		(property "Value" "ESP32-S3-WROOM-1-N8"
-			(at -77.625 127.975 270)
+			(at -77.625 122.475 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "f91e57e6-ecb7-415c-a1c8-c631ad1276e7")
@@ -6103,7 +6103,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf"
-			(at -92.225 127.975 270)
+			(at -92.225 122.475 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -6116,7 +6116,7 @@
 			)
 		)
 		(property "Description" "RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, onboard antenna, SMD"
-			(at -92.225 127.975 270)
+			(at -92.225 122.475 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
