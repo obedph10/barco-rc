@@ -8192,23 +8192,25 @@
 		(dnp no)
 		(uuid "09e8fbb6-169f-4199-ac91-ad151b373ba6")
 		(property "Reference" "D1"
-			(at 114.3 50.8 0)
+			(at 117.475 51.435 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "SMAJ5.0A"
-			(at 114.3 55.88 0)
+			(at 117.475 55.245 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
