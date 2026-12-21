@@ -41,20 +41,6 @@
 		(uuid "15b793d7-a6f2-4843-aa54-35fb3cbbf8fc")
 	)
 	(rectangle
-		(start 13.97 276.41)
-		(end 17.78 277.31)
-		(stroke
-			(width 0.1)
-			(type solid)
-			(color 30 132 73 1)
-		)
-		(fill
-			(type color)
-			(color 30 132 73 1)
-		)
-		(uuid "19bb5d3f-1788-4714-b0fa-3b07a75882f5")
-	)
-	(rectangle
 		(start 13.97 271.33)
 		(end 17.78 272.23)
 		(stroke
@@ -96,20 +82,6 @@
 		(uuid "3071109f-31f6-4fba-9356-fd5c1850ba7d")
 	)
 	(rectangle
-		(start 13.97 268.79)
-		(end 17.78 269.69)
-		(stroke
-			(width 0.1)
-			(type solid)
-			(color 211 84 0 1)
-		)
-		(fill
-			(type color)
-			(color 211 84 0 1)
-		)
-		(uuid "3907c554-0430-40d9-bfa2-d21118522de8")
-	)
-	(rectangle
 		(start 181.61 167.64)
 		(end 297.18 281.94)
 		(stroke
@@ -135,20 +107,6 @@
 			(color 108 52 131 1)
 		)
 		(uuid "70c1126d-950c-4bd2-8a25-9c86725f4da7")
-	)
-	(rectangle
-		(start 13.97 273.87)
-		(end 17.78 274.77)
-		(stroke
-			(width 0.1)
-			(type solid)
-			(color 108 52 131 1)
-		)
-		(fill
-			(type color)
-			(color 108 52 131 1)
-		)
-		(uuid "731e1ff1-654d-4244-b187-85b89c455711")
 	)
 	(rectangle
 		(start 13.97 278.95)
@@ -189,99 +147,6 @@
 			(type none)
 		)
 		(uuid "9a6879da-5d10-4077-95d6-184834abd2fd")
-	)
-	(rectangle
-		(start 13.97 271.33)
-		(end 17.78 272.23)
-		(stroke
-			(width 0.1)
-			(type solid)
-			(color 192 57 43 1)
-		)
-		(fill
-			(type color)
-			(color 192 57 43 1)
-		)
-		(uuid "b0acdfb8-5570-4af2-a6ca-960eb4f09bf6")
-	)
-	(rectangle
-		(start 196.85 13.97)
-		(end 405.13 133.35)
-		(stroke
-			(width 0.2)
-			(type dash)
-			(color 31 97 141 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "b78811f7-2a5f-4400-9156-ed17bfcbbb11")
-	)
-	(rectangle
-		(start 13.97 278.95)
-		(end 17.78 279.85)
-		(stroke
-			(width 0.1)
-			(type solid)
-			(color 20 143 119 1)
-		)
-		(fill
-			(type color)
-			(color 20 143 119 1)
-		)
-		(uuid "b97e36b9-b905-43ec-8fa5-af883388f52e")
-	)
-	(rectangle
-		(start 13.97 167.64)
-		(end 176.53 257.81)
-		(stroke
-			(width 0.2)
-			(type dash)
-			(color 108 52 131 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "b9f54217-8e95-45cb-abb1-241e0e6183e1")
-	)
-	(rectangle
-		(start 181.61 167.64)
-		(end 297.18 281.94)
-		(stroke
-			(width 0.2)
-			(type dash)
-			(color 30 132 73 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "d111733d-bc45-47df-8df4-0b8ca2042bf6")
-	)
-	(rectangle
-		(start 13.97 111.76)
-		(end 191.77 162.56)
-		(stroke
-			(width 0.2)
-			(type dash)
-			(color 192 57 43 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "d6371988-79ce-4724-ada4-992363d23222")
-	)
-	(rectangle
-		(start 13.97 13.97)
-		(end 191.77 106.68)
-		(stroke
-			(width 0.2)
-			(type dash)
-			(color 211 84 0 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "fe8ecab8-30c4-4eb9-a06b-6ddc45889a8c")
 	)
 	(text "NET COLOURS"
 		(exclude_from_sim no)
@@ -444,43 +309,6 @@
 		)
 		(uuid "5061070d-63e6-41a7-8d61-e992b637c66e")
 	)
-	(text "Power 3V3:  +3V3"
-		(exclude_from_sim no)
-		(at 20.32 271.78 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-				(color 192 57 43 1)
-			)
-			(justify left)
-		)
-		(uuid "59c5a503-1f26-455d-a7b9-60de79e2c550")
-	)
-	(text "ESP32-S3 y programacion"
-		(exclude_from_sim no)
-		(at 198.75 16.37 0)
-		(effects
-			(font
-				(size 2.2 2.2)
-				(bold yes)
-				(color 31 97 141 1)
-			)
-			(justify left)
-		)
-		(uuid "5cf265dd-7095-407d-a7c3-b42b37a980cf")
-	)
-	(text "4. D2 (USBLC6-2SC6) y R7/R8 (22R) protegen el par diferencial USB OTG (GPIO19/GPIO20)."
-		(exclude_from_sim no)
-		(at 196.85 152.4 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-				(color 51 51 51 1)
-			)
-			(justify left)
-		)
-		(uuid "5ef2c9b0-e66b-414b-9ebb-68ec46c5349a")
-	)
 	(text "1. Entrada 5V por USB-C power-only (R1/R2 5.1k en CC1/CC2) con fusible 1.5A y TVS SMAJ5.0A."
 		(exclude_from_sim no)
 		(at 196.85 144.78 0)
@@ -518,18 +346,6 @@
 		)
 		(uuid "6e2ac10e-e6d4-4a2c-83f8-1762368fd399")
 	)
-	(text "7. SW1 (ARM) y J4 (E-STOP externo) son activos a nivel bajo con filtro RC; D3/D4/D5 indican estado."
-		(exclude_from_sim no)
-		(at 196.85 160.02 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-				(color 51 51 51 1)
-			)
-			(justify left)
-		)
-		(uuid "71d1dc39-4f3b-4032-be78-de1de0229363")
-	)
 	(text "Debug:  UART_*, ESP_*"
 		(exclude_from_sim no)
 		(at 20.32 279.4 0)
@@ -541,56 +357,6 @@
 			(justify left)
 		)
 		(uuid "7f563a49-a479-41aa-8830-e75a4e0da864")
-	)
-	(text "Entrada 5V USB-C (powerbank)"
-		(exclude_from_sim no)
-		(at 15.87 16.37 0)
-		(effects
-			(font
-				(size 2.2 2.2)
-				(bold yes)
-				(color 211 84 0 1)
-			)
-			(justify left)
-		)
-		(uuid "8030802d-4d4b-4ccc-acf1-fd5187cb3d48")
-	)
-	(text "USB-Host HID (gamepad)"
-		(exclude_from_sim no)
-		(at 15.87 170.04 0)
-		(effects
-			(font
-				(size 2.2 2.2)
-				(bold yes)
-				(color 108 52 131 1)
-			)
-			(justify left)
-		)
-		(uuid "8efce143-fe85-4f2a-ba6a-a190a381e76d")
-	)
-	(text "Operator UI:  ARM_*, ESTOP_*, LED_*"
-		(exclude_from_sim no)
-		(at 20.32 276.86 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-				(color 30 132 73 1)
-			)
-			(justify left)
-		)
-		(uuid "93d3b79f-e0d4-4554-ba6c-8f3309ead1aa")
-	)
-	(text "1. Entrada 5V por USB-C power-only (R1/R2 5.1k en CC1/CC2) con fusible 1.5A y TVS SMAJ5.0A."
-		(exclude_from_sim no)
-		(at 196.85 144.78 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-				(color 51 51 51 1)
-			)
-			(justify left)
-		)
-		(uuid "9e27a97d-1e37-4e26-b9ca-2976434dd485")
 	)
 	(text "Regulador 3V3 / 1A"
 		(exclude_from_sim no)
@@ -605,19 +371,6 @@
 		)
 		(uuid "9f14abe2-f4ac-43ab-b6d4-eda96efa271f")
 	)
-	(text "Interfaz operador (ARM/E-STOP y LEDs)"
-		(exclude_from_sim no)
-		(at 183.51 170.04 0)
-		(effects
-			(font
-				(size 2.2 2.2)
-				(bold yes)
-				(color 30 132 73 1)
-			)
-			(justify left)
-		)
-		(uuid "a4fabf61-0d42-4cb0-a7e2-8113fc25b0a3")
-	)
 	(text "3. U3 (TPS2051CDBV) conmuta y limita VBUS_HOST a 500mA con C10 (100uF) para hot-plug del gamepad."
 		(exclude_from_sim no)
 		(at 196.85 149.86 0)
@@ -629,129 +382,6 @@
 			(justify left)
 		)
 		(uuid "ac96c9b1-a0d3-4253-833c-30835547cbd2")
-	)
-	(text "2. U1 (AMS1117-3.3) entrega +3V3/1A al ESP32-S3-WROOM-1-N8 desde +5V."
-		(exclude_from_sim no)
-		(at 196.85 147.32 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-				(color 51 51 51 1)
-			)
-			(justify left)
-		)
-		(uuid "ad277698-e39e-44bd-a50f-47b389193287")
-	)
-	(text "NET COLOURS"
-		(exclude_from_sim no)
-		(at 13.97 265.43 0)
-		(effects
-			(font
-				(size 2 2)
-				(bold yes)
-				(color 51 51 51 1)
-			)
-			(justify left)
-		)
-		(uuid "b61c194f-414d-4ac6-9504-fc71f736d4bd")
-	)
-	(text "3. U3 (TPS2051CDBV) conmuta y limita VBUS_HOST a 500mA con C10 (100uF) para hot-plug del gamepad."
-		(exclude_from_sim no)
-		(at 196.85 149.86 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-				(color 51 51 51 1)
-			)
-			(justify left)
-		)
-		(uuid "b7eab8a7-b3ac-420a-9836-6b6b1ca8cca7")
-	)
-	(text "5. R5 (10k pull-down) mantiene VBUS_HOST apagado durante reset hasta que el firmware habilita USB_VBUS_EN."
-		(exclude_from_sim no)
-		(at 196.85 154.94 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-				(color 51 51 51 1)
-			)
-			(justify left)
-		)
-		(uuid "bab3ee8c-0140-4160-8e23-981921e0c603")
-	)
-	(text "6. J2 (DEBUG_UART_BOOT) replica exactamente el pinout de power_ctrl para programacion uniforme."
-		(exclude_from_sim no)
-		(at 196.85 157.48 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-				(color 51 51 51 1)
-			)
-			(justify left)
-		)
-		(uuid "d66e545b-f4d9-4b0c-aa5f-4a0a925e605f")
-	)
-	(text "Debug:  UART_*, ESP_*"
-		(exclude_from_sim no)
-		(at 20.32 279.4 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-				(color 20 143 119 1)
-			)
-			(justify left)
-		)
-		(uuid "e29b52ad-a17b-4475-bb4d-a62988690e66")
-	)
-	(text "Regulador 3V3 / 1A"
-		(exclude_from_sim no)
-		(at 15.87 114.16 0)
-		(effects
-			(font
-				(size 2.2 2.2)
-				(bold yes)
-				(color 192 57 43 1)
-			)
-			(justify left)
-		)
-		(uuid "e9219097-6c82-47fa-aa47-27c067a3e1f7")
-	)
-	(text "DESIGN NOTES"
-		(exclude_from_sim no)
-		(at 196.85 140.97 0)
-		(effects
-			(font
-				(size 2 2)
-				(bold yes)
-				(color 51 51 51 1)
-			)
-			(justify left)
-		)
-		(uuid "e99d1be2-888e-4a40-bec9-c69d1d165cd4")
-	)
-	(text "Power 5V:  +5V, VBUS_RAW, VBUS_HOST"
-		(exclude_from_sim no)
-		(at 20.32 269.24 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-				(color 211 84 0 1)
-			)
-			(justify left)
-		)
-		(uuid "f5567012-71bf-4b3a-8934-44830623e4e4")
-	)
-	(text "USB Data:  USB_*"
-		(exclude_from_sim no)
-		(at 20.32 274.32 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-				(color 108 52 131 1)
-			)
-			(justify left)
-		)
-		(uuid "f5f8b0f0-ef2a-403c-aa06-06d30ef66b0c")
 	)
 	(no_connect
 		(at 314.96 81.28)
