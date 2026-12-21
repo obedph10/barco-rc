@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "power_ctrl_local")(type "KiCad")(uri "${KIPRJMOD}/power_ctrl_local.pretty")(options "")(descr "Project-local datasheet-matched footprints for power_ctrl"))
+)
