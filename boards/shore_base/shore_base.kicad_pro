@@ -661,23 +661,23 @@
         "tuning_profile": ""
       },
       {
-        "clearance": 0.2,
+        "clearance": 0.15,
         "name": "Power 3V3",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgb(192, 57, 43)",
-        "track_width": 0.65,
+        "track_width": 0.6,
         "tuning_profile": "",
         "via_diameter": 0.65,
         "via_drill": 0.3
       },
       {
-        "clearance": 0.2,
+        "clearance": 0.15,
         "name": "Power 5V",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgb(211, 84, 0)",
-        "track_width": 0.7,
+        "track_width": 0.65,
         "tuning_profile": "",
         "via_diameter": 0.7,
         "via_drill": 0.35
@@ -733,6 +733,22 @@
         "pattern": "*ESP_*"
       },
       {
+        "netclass": "USB Data",
+        "pattern": "/USB_D*"
+      },
+      {
+        "netclass": "USB Data",
+        "pattern": "/USB_MCU_D*"
+      },
+      {
+        "netclass": "USB Data",
+        "pattern": "USB_D*"
+      },
+      {
+        "netclass": "USB Data",
+        "pattern": "USB_MCU_D*"
+      },
+      {
         "netclass": "Power 5V",
         "pattern": "+5V"
       },
@@ -751,22 +767,6 @@
       {
         "netclass": "Power 3V3",
         "pattern": "+3V3"
-      },
-      {
-        "netclass": "USB Data",
-        "pattern": "/USB_D*"
-      },
-      {
-        "netclass": "USB Data",
-        "pattern": "/USB_MCU_D*"
-      },
-      {
-        "netclass": "USB Data",
-        "pattern": "USB_D*"
-      },
-      {
-        "netclass": "USB Data",
-        "pattern": "USB_MCU_D*"
       }
     ]
   },
