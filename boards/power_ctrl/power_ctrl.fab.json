@@ -1,0 +1,18 @@
+{
+  "kind": "pcb",
+  "name": "Power & Control Board",
+  "source": "power_ctrl.kicad_pcb",
+  "qty": 5,
+  "options": {
+    "layers": 2,
+    "thickness_mm": 1.6,
+    "color": "green",
+    "finish": "hasl_lead_free",
+    "copper_oz": 1
+  },
+  "features": {
+    "width_mm": 60,
+    "height_mm": 40,
+    "min_drill_mm": 0.2
+  }
+}
