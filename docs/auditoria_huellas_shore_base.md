@@ -145,3 +145,29 @@ File not found: ${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_H
 - **`C10` (100uF 16V):** Modelo `CP_Elec_6.3x5.4.step` rasante; media luna negra (cátodo) en pad superior (`GND`) y marca `+` en serigrafía en pad inferior (`VBUS_HOST`) — correcto.
 - **`U2` (ESP32-S3-WROOM-1):** Modelo rasante, pin 1 arriba-izquierda, antena PCB al borde superior (`Y = 100`) con recorte de plano de masa en `B.Cu` verificado en vista `bottom`.
 - **`U1`, `U3`, `D2`, `D3–D5`, `J2`, `J4`, `F1`, `C1–C9`, `C11–C13`, `R1–R13`:** Todos los modelos 3D están presentes, correctamente rotados, sin componentes flotantes ni hundidos y sin colisiones mecánicas.
+
+---
+
+## 5. Verificación Post-Corrección
+
+Todas las fallas críticas (`FAIL`) y advertencias accionables (`WARN`) de la auditoría anterior fueron corregidas en `boards/shore_base/shore_base.kicad_sch` y `boards/shore_base/shore_base.kicad_pcb`, registrando la librería local `shore_base_local` (`boards/shore_base/fp-lib-table`, `boards/shore_base/shore_base_local.pretty/`) y modelos 3D en `boards/shore_base/3dmodels/`.
+
+### 5.1 Resumen de Correcciones Aplicadas
+
+| Ref | Hallazgo original | Corrección aplicada | Estado final |
+| :--- | :--- | :--- | :---: |
+| **`D1`** (`SMAJ5.0A`) | Polaridad invertida (corto directo en `+5V`); símbolo bidireccional `Device:D_TVS` | Reemplazado por símbolo unidireccional `Device:D_Zener` (`rot=270°`) con **Pad 1 (`K`, cátodo)** en **`+5V`** y **Pad 2 (`A`, ánodo)** en **`GND`**. Rotado en PCB a `270°` y verificado en render 3D (banda plateada en `+5V`). | **PASS** |
+| **`J3`** (`AF 90 WJDG`) | Huella SMD incompatible con conector THT (`ΔY=0.97 mm`, sin barrenos) | Creada huella local THT `shore_base_local:USB_A_THT_AF90WJDG` (`4×Ø0.92 mm` PTH con pads `1.52 mm` a `2.71 mm` detrás de `2×Ø2.30 mm` postes `SH` en `±6.57 mm`, pasos `2.5/2.0/2.5 mm`, modelo `3dmodels/USB_A_THT_AF90WJDG.step`). Boca alineada al borde superior (`Y=100.0`), `/USB_D+` y `/USB_D-` re-enrutados en paralelo en `F.Cu` (`0` vías). | **PASS** |
+| **`SW1`** (`KH-6X6X5H-STM`) | Huella 2P (`6.0 mm`) incompatible con switch SMD 4P (`9.1×4.5 mm`) + serigrafía `REF**` | Creada huella local `shore_base_local:SW_SMD_4P_KH-6X6X5H-STM` (`4` pads `2.3×1.5 mm` en `±4.55, ±2.25 mm`, serigrafía limpia sin `REF**`, modelo `3dmodels/SW_SMD_4P_KH-6X6X5H-STM.step`). Actualizado símbolo a `Switch:SW_Push_Dual` con pares puenteados internamente `(1,3)→ARM_BTN_N` y `(2,4)→GND` según hoja de datos Kinghelm (sin corto posible). Re-enrutado en `F.Cu` (`0` vías). | **PASS** |
+| **`J1`** (`TYPE-C-31-M-12`) | Modelo 3D STEP faltante | Creada huella local `shore_base_local:USB_C_Receptacle_TYPE-C-31-M-12` apuntando a `3dmodels/USB_C_TYPE-C-31-M-12.step` (geometría exacta 16P, boca hacia `Y=145.0`). | **PASS** |
+| **`C1, C3, C4, C6, C9`** | MPN `GRM31CR61C106KA88L` sin stock en catálogo del fab | Actualizados a **`CL31A106KBHNNNE`** (`10uF 50V`, 1206, Basic en stock, `>3.3M` uds, consistente con `power_ctrl`). | **PASS** |
+| **`C10`** (`RVT100UF16V67RV0016`) | Símbolo no polarizado `Device:C_Small` | Actualizado a símbolo polarizado **`Device:C_Polarized_Small`** (`Pad 1/+ → VBUS_HOST`, `Pad 2/- → GND`). | **PASS** |
+| **`D3` / `R11`** | `XL-1608UGC-04` (`Vf=3.3 V`) muy justa en riel `+3V3` | Actualizado `D3` a **`19-217/G7C-AN1P2/6T`** (Everlight 0603 Yellow-Green, `Vf=2.0 V`, `>1.5M` uds en stock) y `R11` a **`470R`** (`0603WAF4700T5E`, Basic, `~2.8 mA`). | **PASS** |
+
+### 5.2 Resultados de Verificación Automática y Visual
+
+- **ERC + Auditoría de Esquemático (`kicad_edit {audit: {erc: true}}`):** **AUDIT CLEAN — 0 errores, 0 advertencias** (`0` colisiones de texto/cables, `40` componentes).
+- **DRC + Paridad Esquemático (`kicad-cli pcb drc --severity-all --schematic-parity`):** **0 errores, 0 ítems sin conectar, 0 problemas de paridad esquemático-PCB** (solo `6` advertencias informativas `silk_edge_clearance` en conectores de borde `J1`/`J3`).
+- **Exportación STEP 3D (`kicad-cli pcb export step --subst-models`):** **0 advertencias de modelos faltantes** (`40/40` componentes exportados, `5.93 MB`).
+- **Inspección Visual 3D (`top`, `bottom`, `iso`):** Confirmados visualmente: banda plateada de cátodo de `D1` en el lado `+5V`; los `4` pines de señal y `2` postes de blindaje THT de `J3` centrados en sus barrenos pasantes con boca hacia `Y=100.0`; `4` patas gull-wing de `SW1` centradas en sus pads SMD sin `REF**`; cuerpo metálico 3D de `J1` presente y mirando hacia `Y=145.0`; cero colisiones mecánicas.
+
