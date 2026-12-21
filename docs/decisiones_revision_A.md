@@ -25,7 +25,7 @@ Fecha de corte: 2026-12-20.
 - CAD paramétrico SolidCraft, STEP y mallas de resina del casco modular, tapa, bandeja, pasos de eje/timón, protección de hélice y envolventes internas.
 - La envolvente de batería se trasladó para separar motor y batería; PCB/receptor se apilan dentro de una caja secundaria y el ESC se reserva bajo la tapa. La interferencia batería-cable es intencionada; otras holguras requieren revisión final tras el rediseño ESP32.
 - Script reproducible de masas, hidrostática, energía, RF, propulsión preliminar, presión de tapa, precarga, pistas y cableado; salida JSON generada.
-- El esquema embarcado ya está capturado: auditoría KiCad ERC 0 errores/0 advertencias y netlist esperada coincidente (16 redes, 70 pines). Existe PCB de 60 × 40 mm con reglas preliminares, pero aún no está colocada/ruteada con DRC cerrado. La placa de base todavía no está capturada; no fabricar.
+- El esquema embarcado ya está capturado: auditoría KiCad ERC 0 errores/0 advertencias y netlist esperada coincidente (16 redes, 70 pines). Existe PCB de 60 × 40 mm colocada en bloques y parcialmente ruteada, con redes abiertas y avisos DRC pendientes. La placa de base todavía no está capturada; no fabricar.
 - Existe una implementación C portátil del protocolo y failsafe con prueba unitaria básica. Faltan adaptadores ESP-IDF, USB-host HID real, ESP-NOW, PWM y telemetría.
 
 ## Resultados calculados, no ensayados
