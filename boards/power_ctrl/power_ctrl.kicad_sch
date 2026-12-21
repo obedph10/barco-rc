@@ -5305,23 +5305,25 @@
 		(dnp no)
 		(uuid "27f19374-0c03-4d81-9b45-5aaa9b0d4242")
 		(property "Reference" "D2"
-			(at 127 43.18 0)
+			(at 129.54 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "SMAJ12A"
-			(at 127 48.26 0)
+			(at 129.54 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
@@ -7348,23 +7350,25 @@
 		(dnp no)
 		(uuid "7f4f3786-7e92-4600-be93-9ef6c844131b")
 		(property "Reference" "D3"
-			(at 325.12 162.56 0)
+			(at 327.66 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "PESD5V0S1UL"
-			(at 325.12 167.64 0)
+			(at 327.66 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-882"
@@ -8541,23 +8545,25 @@
 		(dnp no)
 		(uuid "d8eebae1-e546-46c2-82da-c6fe90cdbcec")
 		(property "Reference" "D4"
-			(at 325.12 205.74 0)
+			(at 327.66 207.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "PESD5V0S1UL"
-			(at 325.12 210.82 0)
+			(at 327.66 209.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-882"
